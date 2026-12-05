@@ -1,0 +1,663 @@
+{
+  "episode": {
+    "episode_id": "droid100:episode:77cd9a8eec84c9f18e0afc6a48968a96fd803baeba80aa77017967568376cfea",
+    "dataset_name": "DROID-100",
+    "dataset_version": "1.0.0",
+    "source_reference": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+    "step_count": 166,
+    "language_instructions": [
+      "Put the marker in the pot",
+      "Get the marker from the table and put it inside the silver pot",
+      "Put the marker inside the silver pot"
+    ],
+    "schema_version": "1.0.0",
+    "provenance": {
+      "source_dataset": "DROID-100",
+      "source_reference": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+      "source_split": "train",
+      "contract_version": "1.0.0",
+      "source_metadata_fields": [
+        "episode_metadata.file_path",
+        "episode_metadata.recording_folderpath"
+      ]
+    },
+    "metadata": {
+      "episode_metadata": {
+        "file_path": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+        "recording_folderpath": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/recordings/MP4"
+      }
+    }
+  },
+  "steps": [
+    {
+      "episode_id": "droid100:episode:77cd9a8eec84c9f18e0afc6a48968a96fd803baeba80aa77017967568376cfea",
+      "step_index": 0,
+      "observations": {
+        "images": {
+          "exterior_image_1_left": {
+            "field_name": "exterior_image_1_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "exterior_image_2_left": {
+            "field_name": "exterior_image_2_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "wrist_image_left": {
+            "field_name": "wrist_image_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          }
+        },
+        "language": {
+          "language_instruction": "Put the marker in the pot",
+          "language_instruction_2": "Get the marker from the table and put it inside the silver pot",
+          "language_instruction_3": "Put the marker inside the silver pot"
+        },
+        "reward": {
+          "value": 0.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        },
+        "discount": {
+          "value": 1.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        }
+      },
+      "robot_state": {
+        "cartesian_position": {
+          "value": [
+            0.3833988308906555,
+            0.07344377785921097,
+            0.5499107241630554,
+            -2.893483877182007,
+            -0.19573815166950226,
+            0.12700165808200836
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            6
+          ]
+        },
+        "gripper_position": {
+          "value": [
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            1
+          ]
+        },
+        "joint_position": {
+          "value": [
+            0.15790215134620667,
+            -0.5977073907852173,
+            -0.008947020396590233,
+            -2.3909943103790283,
+            0.2606939375400543,
+            1.981839656829834,
+            -0.08346986770629883
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        }
+      },
+      "action": {
+        "vector": {
+          "value": [
+            0.38357484340667725,
+            0.07346952706575394,
+            0.5513594150543213,
+            -2.8934216499328613,
+            -0.1987120658159256,
+            0.12699034810066223,
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        },
+        "action_dict": {
+          "cartesian_position": {
+            "value": [
+              0.38357484340667725,
+              0.07346952706575394,
+              0.5513594150543213,
+              -2.8934216499328613,
+              -0.1987120658159256,
+              0.12699034810066223
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "cartesian_velocity": {
+            "value": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "gripper_position": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "gripper_velocity": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "joint_position": {
+            "value": [
+              0.14362852275371552,
+              -0.5973312854766846,
+              0.0020117349922657013,
+              -2.386190414428711,
+              0.2679416239261627,
+              1.9780784845352173,
+              -0.08980261534452438
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          },
+          "joint_velocity": {
+            "value": [
+              -0.07136133313179016,
+              0.0033380109816789627,
+              0.05471270903944969,
+              0.01067859586328268,
+              0.036238253116607666,
+              -0.01887485384941101,
+              -0.03163310885429382
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          }
+        }
+      },
+      "boundary_flags": {
+        "is_first": true,
+        "is_last": false,
+        "is_terminal": false
+      },
+      "timestamp": null,
+      "provenance": {
+        "source_dataset": "DROID-100",
+        "source_reference": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+        "source_step_index": 0,
+        "source_fields": {
+          "action": "steps.action",
+          "action_dict": "steps.action_dict",
+          "observation": "steps.observation",
+          "language": "steps.language_instruction*",
+          "boundary_flags": "steps.is_first/is_last/is_terminal"
+        },
+        "contract_version": "1.0.0"
+      }
+    },
+    {
+      "episode_id": "droid100:episode:77cd9a8eec84c9f18e0afc6a48968a96fd803baeba80aa77017967568376cfea",
+      "step_index": 1,
+      "observations": {
+        "images": {
+          "exterior_image_1_left": {
+            "field_name": "exterior_image_1_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "exterior_image_2_left": {
+            "field_name": "exterior_image_2_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "wrist_image_left": {
+            "field_name": "wrist_image_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          }
+        },
+        "language": {
+          "language_instruction": "Put the marker in the pot",
+          "language_instruction_2": "Get the marker from the table and put it inside the silver pot",
+          "language_instruction_3": "Put the marker inside the silver pot"
+        },
+        "reward": {
+          "value": 0.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        },
+        "discount": {
+          "value": 1.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        }
+      },
+      "robot_state": {
+        "cartesian_position": {
+          "value": [
+            0.3835889995098114,
+            0.07346737384796143,
+            0.5514423847198486,
+            -2.8934125900268555,
+            -0.19887904822826385,
+            0.12697435915470123
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            6
+          ]
+        },
+        "gripper_position": {
+          "value": [
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            1
+          ]
+        },
+        "joint_position": {
+          "value": [
+            0.1578986793756485,
+            -0.5980038046836853,
+            -0.008937465026974678,
+            -2.388164520263672,
+            0.26069435477256775,
+            1.9818555116653442,
+            -0.08347058296203613
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        }
+      },
+      "action": {
+        "vector": {
+          "value": [
+            0.38375794887542725,
+            0.07347417622804642,
+            0.5525535941123962,
+            -2.8933467864990234,
+            -0.20112468302249908,
+            0.1269303858280182,
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        },
+        "action_dict": {
+          "cartesian_position": {
+            "value": [
+              0.38375794887542725,
+              0.07347417622804642,
+              0.5525535941123962,
+              -2.8933467864990234,
+              -0.20112468302249908,
+              0.1269303858280182
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "cartesian_velocity": {
+            "value": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "gripper_position": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "gripper_velocity": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "joint_position": {
+            "value": [
+              0.1436219960451126,
+              -0.597432017326355,
+              0.0019641146063804626,
+              -2.383871555328369,
+              0.2679431140422821,
+              1.9780683517456055,
+              -0.08979938924312592
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          },
+          "joint_velocity": {
+            "value": [
+              -0.07135948538780212,
+              0.003370370017364621,
+              0.05463128909468651,
+              0.010757146403193474,
+              0.03625338152050972,
+              -0.018943889066576958,
+              -0.03161720186471939
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          }
+        }
+      },
+      "boundary_flags": {
+        "is_first": false,
+        "is_last": false,
+        "is_terminal": false
+      },
+      "timestamp": null,
+      "provenance": {
+        "source_dataset": "DROID-100",
+        "source_reference": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+        "source_step_index": 1,
+        "source_fields": {
+          "action": "steps.action",
+          "action_dict": "steps.action_dict",
+          "observation": "steps.observation",
+          "language": "steps.language_instruction*",
+          "boundary_flags": "steps.is_first/is_last/is_terminal"
+        },
+        "contract_version": "1.0.0"
+      }
+    },
+    {
+      "episode_id": "droid100:episode:77cd9a8eec84c9f18e0afc6a48968a96fd803baeba80aa77017967568376cfea",
+      "step_index": 2,
+      "observations": {
+        "images": {
+          "exterior_image_1_left": {
+            "field_name": "exterior_image_1_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "exterior_image_2_left": {
+            "field_name": "exterior_image_2_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          },
+          "wrist_image_left": {
+            "field_name": "wrist_image_left",
+            "dtype": "<dtype: 'uint8'>",
+            "shape": [
+              180,
+              320,
+              3
+            ],
+            "encoding_format": "jpeg",
+            "payload_included": false
+          }
+        },
+        "language": {
+          "language_instruction": "Put the marker in the pot",
+          "language_instruction_2": "Get the marker from the table and put it inside the silver pot",
+          "language_instruction_3": "Put the marker inside the silver pot"
+        },
+        "reward": {
+          "value": 0.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        },
+        "discount": {
+          "value": 1.0,
+          "dtype": "<dtype: 'float32'>",
+          "shape": []
+        }
+      },
+      "robot_state": {
+        "cartesian_position": {
+          "value": [
+            0.38376593589782715,
+            0.07347538322210312,
+            0.5525954961776733,
+            -2.893340587615967,
+            -0.20120766758918762,
+            0.12692904472351074
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            6
+          ]
+        },
+        "gripper_position": {
+          "value": [
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            1
+          ]
+        },
+        "joint_position": {
+          "value": [
+            0.1578959822654724,
+            -0.5981036424636841,
+            -0.008963925763964653,
+            -2.385937452316284,
+            0.26069551706314087,
+            1.9818570613861084,
+            -0.08347627520561218
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        }
+      },
+      "action": {
+        "vector": {
+          "value": [
+            0.38265907764434814,
+            0.07552027702331543,
+            0.5495209693908691,
+            -2.895186424255371,
+            -0.20202067494392395,
+            0.12307539582252502,
+            0.0
+          ],
+          "dtype": "<dtype: 'float64'>",
+          "shape": [
+            7
+          ]
+        },
+        "action_dict": {
+          "cartesian_position": {
+            "value": [
+              0.38265907764434814,
+              0.07552027702331543,
+              0.5495209693908691,
+              -2.895186424255371,
+              -0.20202067494392395,
+              0.12307539582252502
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "cartesian_velocity": {
+            "value": [
+              -0.01566740870475769,
+              0.027024200186133385,
+              -0.046480972319841385,
+              -0.012023619376122952,
+              -0.0014677648432552814,
+              -0.028235679492354393
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              6
+            ]
+          },
+          "gripper_position": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "gripper_velocity": {
+            "value": [
+              0.0
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              1
+            ]
+          },
+          "joint_position": {
+            "value": [
+              0.14347316324710846,
+              -0.599672257900238,
+              0.006975200027227402,
+              -2.392564535140991,
+              0.2682308852672577,
+              1.9869805574417114,
+              -0.08368264883756638
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          },
+          "joint_velocity": {
+            "value": [
+              -0.07213276624679565,
+              -0.007811115123331547,
+              0.07960255444049835,
+              -0.03722653537988663,
+              0.03768290579319,
+              0.02561992034316063,
+              -0.0010522045195102692
+            ],
+            "dtype": "<dtype: 'float64'>",
+            "shape": [
+              7
+            ]
+          }
+        }
+      },
+      "boundary_flags": {
+        "is_first": false,
+        "is_last": false,
+        "is_terminal": false
+      },
+      "timestamp": null,
+      "provenance": {
+        "source_dataset": "DROID-100",
+        "source_reference": "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+        "source_step_index": 2,
+        "source_fields": {
+          "action": "steps.action",
+          "action_dict": "steps.action_dict",
+          "observation": "steps.observation",
+          "language": "steps.language_instruction*",
+          "boundary_flags": "steps.is_first/is_last/is_terminal"
+        },
+        "contract_version": "1.0.0"
+      }
+    }
+  ]
+}

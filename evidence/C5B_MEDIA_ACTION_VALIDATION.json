@@ -1,0 +1,227 @@
+{
+  "action_artifact_count": 1,
+  "action_summaries": {
+    "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin": {
+      "dtype": "<f4",
+      "expected_fields": {
+        "action": {
+          "dtype": "float32",
+          "shape": [
+            7
+          ]
+        },
+        "state": {
+          "dtype": "float32",
+          "shape": [
+            7
+          ]
+        }
+      },
+      "expected_spec_name": "droid_lerobot",
+      "fields": {
+        "action": {
+          "dtype": "float32",
+          "finite_count": 1162,
+          "max": 3.1361780166625977,
+          "min": -3.1414527893066406,
+          "nonfinite_count": 0,
+          "shape": [
+            166,
+            7
+          ]
+        },
+        "state": {
+          "dtype": "float32",
+          "finite_count": 1162,
+          "max": 3.136382818222046,
+          "min": -3.139416217803955,
+          "nonfinite_count": 0,
+          "shape": [
+            166,
+            7
+          ]
+        }
+      },
+      "file_size_bytes": 10320,
+      "format_version": 2,
+      "frame_data_offset": 1024,
+      "frame_record_size_bytes": 56,
+      "header": {
+        "dtype": "<f4",
+        "format_version": 2,
+        "frame_data_offset": 1024,
+        "frame_record_size_bytes": 56,
+        "layout": "frame_major_with_per_clip_tail",
+        "num_frames": 166,
+        "per_clip_fields": [],
+        "per_clip_offset": 10320,
+        "per_clip_size_bytes": 0,
+        "per_frame_fields": [
+          {
+            "byte_offset": 0,
+            "name": "action",
+            "shape": [
+              7
+            ]
+          },
+          {
+            "byte_offset": 28,
+            "name": "state",
+            "shape": [
+              7
+            ]
+          }
+        ],
+        "source_dataset": "droid_lerobot",
+        "spec_name": "droid_lerobot"
+      },
+      "magic_valid": true,
+      "native_decoder": "cosmos_curator.next.media.action_binary.decode_action_bin",
+      "native_header_parser": "cosmos_curator.next.media.action_binary._parse_header",
+      "num_frames": 166,
+      "path": "c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin",
+      "per_clip_offset": 10320,
+      "per_clip_size_bytes": 0,
+      "relative_path": "7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin",
+      "sha256": "a82b2d678426061070c69fe50013aa704d471373ae4ee6386f330aa0afeccea2",
+      "size_bytes": 10320,
+      "source_dataset": "droid_lerobot",
+      "spec_name": "droid_lerobot",
+      "uri": "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin"
+    }
+  },
+  "c5c_checks_deferred": [
+    "failure injection and recovery",
+    "reproducibility and restart checks",
+    "remaining C5 persistence/indexing resilience checks"
+  ],
+  "clip_count": 3,
+  "config_root": "/home/vis60/cosmos_curator_local_workspace",
+  "cross_artifact_valid": true,
+  "dataset_version": 2,
+  "errors": [],
+  "lance_uri": "/home/vis60/cosmos_curator_local_workspace/c4/output/lerobot-clips/lance/clips.lance",
+  "media_summaries": {
+    "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_1_left/a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5.mp4": {
+      "codec": "libdav1d",
+      "decoded_frame_count": 166,
+      "duration_s": 11.066667,
+      "first_timestamp": 0.0,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "fps": 15.0,
+      "height": 180,
+      "last_timestamp": 11.0,
+      "path": "c4/output/lerobot-clips/video/observation.images.exterior_image_1_left/a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5.mp4",
+      "relative_path": "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5.mp4",
+      "sha256": "8635ea9c127a8e0c6129e8f5814d62d61418b686526fc89b92286ff042aeec66",
+      "size_bytes": 1450199,
+      "time_base": "1/15360",
+      "uri": "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_1_left/a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5.mp4",
+      "width": 320
+    },
+    "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_2_left/6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893.mp4": {
+      "codec": "libdav1d",
+      "decoded_frame_count": 166,
+      "duration_s": 11.066667,
+      "first_timestamp": 0.0,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "fps": 15.0,
+      "height": 180,
+      "last_timestamp": 11.0,
+      "path": "c4/output/lerobot-clips/video/observation.images.exterior_image_2_left/6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893.mp4",
+      "relative_path": "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893.mp4",
+      "sha256": "36926ac3d683775dedfb5e8869ab9246980fbfb5823979bd78ee83fb72c4e80f",
+      "size_bytes": 1369118,
+      "time_base": "1/15360",
+      "uri": "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_2_left/6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893.mp4",
+      "width": 320
+    },
+    "file:///config/c4/output/lerobot-clips/video/observation.images.wrist_image_left/13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b.mp4": {
+      "codec": "libdav1d",
+      "decoded_frame_count": 166,
+      "duration_s": 11.066667,
+      "first_timestamp": 0.0,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "fps": 15.0,
+      "height": 180,
+      "last_timestamp": 11.0,
+      "path": "c4/output/lerobot-clips/video/observation.images.wrist_image_left/13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b.mp4",
+      "relative_path": "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b.mp4",
+      "sha256": "80626b4dc314c3772db04e6e20bf7593a01da6c8f05d513e81e4ad81a6bbbdd0",
+      "size_bytes": 667162,
+      "time_base": "1/15360",
+      "uri": "file:///config/c4/output/lerobot-clips/video/observation.images.wrist_image_left/13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b.mp4",
+      "width": 320
+    }
+  },
+  "milestone": "C5B",
+  "observed_tasks": [
+    "Put the marker in the pot"
+  ],
+  "pts_alignment": {
+    "reason": "No stronger cross-camera PTS precision claim is made in C5B.",
+    "status": "UNVERIFIED"
+  },
+  "read_only": true,
+  "records_per_span_group": {
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857": 3
+  },
+  "schema": {
+    "fields": "record_schema_version: int32 not null\nmedia_contract_version: int32 not null\nclip_id: string not null\nspan_group_id: string not null\nview_name: string not null\nsource_id: string not null\nsource_dataset: string not null\nepisode_id: string not null\nepisode_index: int32 not null\nsubtask_index: int32 not null\nsubtask_name: string not null\ntask_index: int32 not null\ntask_name: string not null\ntask_description: large_string\nframe_start: int32 not null\nframe_end: int32 not null\nstart_ns: int64 not null\nend_ns: int64 not null\nnative_fps: double not null\nepisode_from_timestamp: double not null\nclip_uri: large_string not null\naction_data_uri: large_string not null\ncamera_motion_annotation: large_string"
+  },
+  "source_datasets": [
+    "droid_lerobot"
+  ],
+  "span_count": 1,
+  "status": "PASS",
+  "tests": [
+    {
+      "detail": "Lance opened and records were read read-only.",
+      "id": "C5B-T01",
+      "result": "PASS"
+    },
+    {
+      "detail": "All referenced MP4 and ACT2 artifacts were validated.",
+      "id": "C5B-T02",
+      "result": "PASS"
+    },
+    {
+      "detail": "Native ACT2 decoder and cross-artifact checks passed.",
+      "id": "C5B-T03",
+      "result": "PASS"
+    }
+  ],
+  "tests_passed": 3,
+  "tests_unverified": 0,
+  "timing_provenance": "native_fps is nominal; measured timestamp accuracy is not claimed",
+  "total_records": 3,
+  "unique_action_uris": [
+    "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin"
+  ],
+  "unique_clip_ids": [
+    "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+    "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+    "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5"
+  ],
+  "unique_source_episodes": [
+    "droid_lerobot:0"
+  ],
+  "unique_span_groups": [
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857"
+  ],
+  "unique_views": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ],
+  "views_per_span_group": {
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857": [
+      "observation.images.exterior_image_1_left",
+      "observation.images.exterior_image_2_left",
+      "observation.images.wrist_image_left"
+    ]
+  },
+  "warnings": [
+    "native_fps is nominal; measured timestamp accuracy is not claimed."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physical-ai-data-curation/configs/curation.contract.json",
+  "contract_name": "physical-ai-data-curation",
+  "contract_version": "1.0.0",
+  "status": "DESIGN_ONLY_C0",
+  "dataset_identity": {
+    "allowed_dataset_name": "DROID-100",
+    "allowed_dataset_family": "DROID",
+    "alternate_datasets_allowed": false,
+    "raw_data_status": "NOT_ACQUIRED_C0",
+    "verification_status": "UNVERIFIED_C2"
+  },
+  "pipeline_stage_sequence": ["acquisition_manifest", "rlds_adapter", "normalization", "video_clip_preparation", "cosmos_curator", "lance_persistence", "ray_quality", "embeddings", "similarity_curation", "recovery", "benchmark", "publication"],
+  "quality_rule_ids": ["QG01", "QG02", "QG03", "QG04", "QG05", "QG06", "QG07", "QG08", "QG09", "QG10", "QG11", "QG12", "QG13", "QG14"],
+  "policy_modes": {
+    "required_integrity_gates": true,
+    "quality_thresholds": "DEFERRED",
+    "curation_thresholds": "PROVISIONAL",
+    "skipped_requires_reason": true,
+    "failed_records_must_be_reconciled": true
+  },
+  "reproducibility": {
+    "deterministic_ids": true,
+    "canonical_serialization": "UTF-8 JSON with sorted keys and no insignificant whitespace",
+    "hash_algorithm": "SHA-256",
+    "immutable_input_snapshot_required": true,
+    "publication_manifest_required": true
+  },
+  "runtime_placeholders": {
+    "cosmos_curator_version": "UNVERIFIED_C4",
+    "ray_version": "UNVERIFIED_C1",
+    "lance_version": "UNVERIFIED_C1",
+    "pyarrow_version": "UNVERIFIED_C1",
+    "embedding_model": "UNVERIFIED_C1",
+    "embedding_dimension": null,
+    "quality_thresholds": "DEFERRED_TO_C6_C8"
+  }
+}

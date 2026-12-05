@@ -1,0 +1,144 @@
+{
+  "action_embedding_reason": "insufficient_distinct_action_artifacts_for_native_97d_PCA_fit",
+  "action_embedding_status": "DEFERRED_CURRENT_FIXTURE",
+  "artifact_uris": {
+    "action_data_uri": [
+      "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin",
+      "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin",
+      "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin"
+    ],
+    "clip_uri": [
+      "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_1_left/a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5.mp4",
+      "file:///config/c4/output/lerobot-clips/video/observation.images.exterior_image_2_left/6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893.mp4",
+      "file:///config/c4/output/lerobot-clips/video/observation.images.wrist_image_left/13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b.mp4"
+    ]
+  },
+  "base_fields": [
+    "record_schema_version",
+    "media_contract_version",
+    "clip_id",
+    "span_group_id",
+    "view_name",
+    "source_id",
+    "source_dataset",
+    "episode_id",
+    "episode_index",
+    "subtask_index",
+    "subtask_name",
+    "task_index",
+    "task_name",
+    "task_description",
+    "frame_start",
+    "frame_end",
+    "start_ns",
+    "end_ns",
+    "native_fps",
+    "episode_from_timestamp",
+    "clip_uri",
+    "action_data_uri",
+    "camera_motion_annotation"
+  ],
+  "base_fingerprint_matches": true,
+  "base_fingerprint_sha256": "fbba65bad4f52b1e035e305c6e06db3b6874e0e652d76f5dd50baceea79e59de",
+  "clip_ids": [
+    "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+    "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+    "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5"
+  ],
+  "destination_base_fingerprint_sha256": "fbba65bad4f52b1e035e305c6e06db3b6874e0e652d76f5dd50baceea79e59de",
+  "destination_initial_lance_version": 2,
+  "destination_lance_uri": "/home/vis60/cosmos_curator_local_workspace/c7/clips.lance",
+  "destination_row_count": 3,
+  "destination_schema_fields": [
+    "record_schema_version",
+    "media_contract_version",
+    "clip_id",
+    "span_group_id",
+    "view_name",
+    "source_id",
+    "source_dataset",
+    "episode_id",
+    "episode_index",
+    "subtask_index",
+    "subtask_name",
+    "task_index",
+    "task_name",
+    "task_description",
+    "frame_start",
+    "frame_end",
+    "start_ns",
+    "end_ns",
+    "native_fps",
+    "episode_from_timestamp",
+    "clip_uri",
+    "action_data_uri",
+    "camera_motion_annotation"
+  ],
+  "embedding_columns_present": [],
+  "media_and_action_payloads_copied": false,
+  "milestone": "C7",
+  "read_only_source": true,
+  "row_count_preserved": true,
+  "row_identities": [
+    [
+      "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+      "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+      "observation.images.wrist_image_left"
+    ],
+    [
+      "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+      "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+      "observation.images.exterior_image_2_left"
+    ],
+    [
+      "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5",
+      "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+      "observation.images.exterior_image_1_left"
+    ]
+  ],
+  "source_datasets": [
+    "droid_lerobot"
+  ],
+  "source_lance_uri": "/home/vis60/cosmos_curator_local_workspace/c4/output/lerobot-clips/lance/clips.lance",
+  "source_lance_version": 2,
+  "source_row_count": 3,
+  "source_schema_fields": [
+    "record_schema_version",
+    "media_contract_version",
+    "clip_id",
+    "span_group_id",
+    "view_name",
+    "source_id",
+    "source_dataset",
+    "episode_id",
+    "episode_index",
+    "subtask_index",
+    "subtask_name",
+    "task_index",
+    "task_name",
+    "task_description",
+    "frame_start",
+    "frame_end",
+    "start_ns",
+    "end_ns",
+    "native_fps",
+    "episode_from_timestamp",
+    "clip_uri",
+    "action_data_uri",
+    "camera_motion_annotation"
+  ],
+  "span_group_ids": [
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857"
+  ],
+  "status": "PASS",
+  "task_names": [
+    "Put the marker in the pot"
+  ],
+  "views": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ]
+}

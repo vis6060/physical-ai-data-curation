@@ -1,0 +1,348 @@
+{
+  "c5b_checks_deferred": [
+    "full media decoding",
+    "ACT2 binary payload inspection",
+    "cross-file temporal synchronization",
+    "media/action payload integrity"
+  ],
+  "dataset_version": 2,
+  "errors": [],
+  "frame_boundary_convention": "half-open [frame_start, frame_end), per repository clip identity contract",
+  "lance_uri": "/home/vis60/cosmos_curator_local_workspace/c4/output/lerobot-clips/lance/clips.lance",
+  "milestone": "C5A",
+  "observed_tasks": [
+    "Put the marker in the pot"
+  ],
+  "provenance_fields": [
+    "clip_id",
+    "span_group_id",
+    "source_dataset",
+    "episode_id",
+    "episode_index",
+    "task_index",
+    "task_name",
+    "subtask_index",
+    "subtask_name",
+    "view_name",
+    "frame_start",
+    "frame_end",
+    "start_ns",
+    "end_ns",
+    "native_fps",
+    "episode_from_timestamp",
+    "clip_uri",
+    "action_data_uri"
+  ],
+  "provenance_valid": true,
+  "read_only": true,
+  "records_per_span_group": {
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857": 3
+  },
+  "schema": {
+    "additional_fields": [],
+    "fields": {
+      "action_data_uri": {
+        "nullable": false,
+        "type": "large_string"
+      },
+      "camera_motion_annotation": {
+        "nullable": true,
+        "type": "large_string"
+      },
+      "clip_id": {
+        "nullable": false,
+        "type": "string"
+      },
+      "clip_uri": {
+        "nullable": false,
+        "type": "large_string"
+      },
+      "end_ns": {
+        "nullable": false,
+        "type": "int64"
+      },
+      "episode_from_timestamp": {
+        "nullable": false,
+        "type": "double"
+      },
+      "episode_id": {
+        "nullable": false,
+        "type": "string"
+      },
+      "episode_index": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "frame_end": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "frame_start": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "media_contract_version": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "native_fps": {
+        "nullable": false,
+        "type": "double"
+      },
+      "record_schema_version": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "source_dataset": {
+        "nullable": false,
+        "type": "string"
+      },
+      "source_id": {
+        "nullable": false,
+        "type": "string"
+      },
+      "span_group_id": {
+        "nullable": false,
+        "type": "string"
+      },
+      "start_ns": {
+        "nullable": false,
+        "type": "int64"
+      },
+      "subtask_index": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "subtask_name": {
+        "nullable": false,
+        "type": "string"
+      },
+      "task_description": {
+        "nullable": true,
+        "type": "large_string"
+      },
+      "task_index": {
+        "nullable": false,
+        "type": "int32"
+      },
+      "task_name": {
+        "nullable": false,
+        "type": "string"
+      },
+      "view_name": {
+        "nullable": false,
+        "type": "string"
+      }
+    },
+    "required_fields": [
+      "record_schema_version",
+      "media_contract_version",
+      "clip_id",
+      "span_group_id",
+      "view_name",
+      "source_id",
+      "source_dataset",
+      "episode_id",
+      "episode_index",
+      "subtask_index",
+      "subtask_name",
+      "task_index",
+      "task_name",
+      "task_description",
+      "frame_start",
+      "frame_end",
+      "start_ns",
+      "end_ns",
+      "native_fps",
+      "episode_from_timestamp",
+      "clip_uri",
+      "action_data_uri",
+      "camera_motion_annotation"
+    ]
+  },
+  "source_datasets": [
+    "droid_lerobot"
+  ],
+  "status": "PASS",
+  "tests": [
+    {
+      "detail": "Lance dataset opened successfully.",
+      "id": "C5A-T01",
+      "result": "PASS"
+    },
+    {
+      "detail": "Dataset version recorded.",
+      "id": "C5A-T05",
+      "result": "PASS"
+    },
+    {
+      "detail": "Lance schema is readable.",
+      "id": "C5A-T02",
+      "result": "PASS"
+    },
+    {
+      "detail": "All required Lance schema fields are present.",
+      "id": "C5A-T06",
+      "result": "PASS"
+    },
+    {
+      "detail": "Required field types are compatible with the C5A contract.",
+      "id": "C5A-T07",
+      "result": "PASS"
+    },
+    {
+      "detail": "Additional schema fields recorded: []",
+      "id": "C5A-T08",
+      "result": "PASS"
+    },
+    {
+      "detail": "Metadata records were read through the Lance table API.",
+      "id": "C5A-T03",
+      "result": "PASS"
+    },
+    {
+      "detail": "Read 3 Lance records.",
+      "id": "C5A-T04",
+      "result": "PASS"
+    },
+    {
+      "detail": "Every readable record contains the required provenance fields.",
+      "id": "C5A-T09",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'action_data_uri' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'clip_id' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'clip_uri' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'source_dataset' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'span_group_id' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "Field 'view_name' is nonempty for all records.",
+      "id": "C5A-T10",
+      "result": "PASS"
+    },
+    {
+      "detail": "clip_id values are nonempty and unique.",
+      "id": "C5A-T11",
+      "result": "PASS"
+    },
+    {
+      "detail": "Frame ranges are finite, nonnegative, and frame_end is greater than frame_start.",
+      "id": "C5A-T12",
+      "result": "PASS"
+    },
+    {
+      "detail": "All native_fps values are finite and positive.",
+      "id": "C5A-T13",
+      "result": "PASS"
+    },
+    {
+      "detail": "Present timestamp ranges are finite and ordered.",
+      "id": "C5A-T14",
+      "result": "PASS"
+    },
+    {
+      "detail": "Optional numeric provenance fields are compatible when populated.",
+      "id": "C5A-T15",
+      "result": "PASS"
+    },
+    {
+      "detail": "episode_from_timestamp values are finite floating-point seconds, including zero and fractional offsets.",
+      "id": "C5A-T16",
+      "result": "PASS"
+    },
+    {
+      "detail": "Every record has record_schema_version == 4.",
+      "id": "C5A-T22",
+      "result": "PASS"
+    },
+    {
+      "detail": "Every record has media_contract_version == 1.",
+      "id": "C5A-T23",
+      "result": "PASS"
+    },
+    {
+      "detail": "Observed source_dataset values: ['droid_lerobot']",
+      "id": "C5A-T17",
+      "result": "PASS"
+    },
+    {
+      "detail": "All native_fps values match expected 15.0.",
+      "id": "C5A-T18",
+      "result": "PASS"
+    },
+    {
+      "detail": "Each span group maps to one action URI; shared action URIs remain valid across views.",
+      "id": "C5A-T19",
+      "result": "PASS"
+    },
+    {
+      "detail": "Span-level provenance is mutually consistent; camera-specific clip/view fields may differ.",
+      "id": "C5A-T20",
+      "result": "PASS"
+    },
+    {
+      "detail": "Expected 3 rows; observed 3.",
+      "id": "C5A-T21",
+      "result": "PASS"
+    }
+  ],
+  "tests_passed": 28,
+  "tests_unverified": 0,
+  "timing_provenance": "native_fps is nominal; measured timestamp accuracy is not claimed",
+  "total_records": 3,
+  "unique_action_uri_count": 1,
+  "unique_action_uris": [
+    "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin"
+  ],
+  "unique_clip_id_count": 3,
+  "unique_clip_ids": [
+    "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+    "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+    "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5"
+  ],
+  "unique_source_episode_count": 1,
+  "unique_source_episodes": [
+    "droid_lerobot:0"
+  ],
+  "unique_span_group_count": 1,
+  "unique_span_groups": [
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857"
+  ],
+  "unique_view_count": 3,
+  "unique_views": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ],
+  "views_per_span_group": {
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857": [
+      "observation.images.exterior_image_1_left",
+      "observation.images.exterior_image_2_left",
+      "observation.images.wrist_image_left"
+    ]
+  },
+  "warnings": [
+    "C5A validates reference strings only; media and ACT2 payload contents are deferred to C5B.",
+    "native_fps is treated as nominal metadata; no measured timestamp accuracy is inferred."
+  ]
+}

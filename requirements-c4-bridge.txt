@@ -1,0 +1,9 @@
+# C4 bridge dependency policy
+#
+# Do not install an arbitrary LeRobot version here. The PC execution must
+# determine the compatible LeRobot package/version from the pinned NVIDIA
+# Cosmos Curator v2.9.0 environment or NVIDIA's robot-action-split sample
+# instructions, then record the installed version in C4 evidence.
+#
+# The C3 environment remains the source of TensorFlow/TFDS dependencies.
+# This file intentionally contains no fabricated LeRobot pin.

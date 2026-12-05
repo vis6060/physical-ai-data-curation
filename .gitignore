@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Pixi
+.pixi/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime datasets / generated stores
+*.lance/
+**/*.lance/
+droid*/
+DROID*/
+lerobot*/
+runtime/
+workspace/
+
+# Model weights / caches
+models/
+**/models/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+.cache/
+huggingface/
+
+# Large media / archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.tar
+*.tar.gz
+*.zip
+
+# Ray / temp
+ray_results/
+tmp/
+temp/
+
+# Secrets
+.env
+.env.*
+config.yaml
+cosmos_curator.yaml
+*token*
+*credentials*
+
+# Optional: exclude bulky runtime logs
+evidence/*RUNTIME_LOG*.txt
+
+# C8 unfinished implementation - public release stops at validated C7
+scripts/c8_curation_common.py
+scripts/prepare_c8_workspace.py
+scripts/validate_c8_curation.py
+configs/C8_DROID_TEXT_IMAGE_CURATE.yaml
+tests/test_c8_curation_static.py
+docs/C8_MULTIMODAL_CURATION.md
+
+# Local runtime artifacts
+.pixi/
+*.lance/
+**/*.lance/
+models/
+**/models/
+*.safetensors
+*.mp4
+*.bin
+.cache/
+ray_results/

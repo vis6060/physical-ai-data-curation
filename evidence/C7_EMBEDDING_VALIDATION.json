@@ -1,0 +1,194 @@
+{
+  "action_embedding_reason": "insufficient_distinct_action_artifacts_for_native_97d_PCA_fit",
+  "action_embedding_status": "DEFERRED_CURRENT_FIXTURE",
+  "base_data_preserved": true,
+  "base_fingerprint_after": "fbba65bad4f52b1e035e305c6e06db3b6874e0e652d76f5dd50baceea79e59de",
+  "base_fingerprint_before": "fbba65bad4f52b1e035e305c6e06db3b6874e0e652d76f5dd50baceea79e59de",
+  "c8_executed": false,
+  "checks": {
+    "action_deferred": true,
+    "base_data_preserved": true,
+    "embedding_columns_additive": true,
+    "image_schema": true,
+    "row_alignment": true,
+    "row_count_unchanged": true,
+    "source_dataset": true,
+    "text_schema": true
+  },
+  "clip_ids": [
+    "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+    "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+    "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5"
+  ],
+  "errors": [],
+  "full_vectors_in_evidence": false,
+  "image": {
+    "applicable_rows": 3,
+    "failed_rows": 0,
+    "finite_values": 1152,
+    "model_id_consistent": true,
+    "model_id_field": "embedding_image_model_id",
+    "model_id_values": [
+      "918d00b3d79653a582796851942b617ad395a71bf31ca5273bd370d548587bbb"
+    ],
+    "nonfinite_values": 0,
+    "norm_statistics": {
+      "max": 0.999999977794627,
+      "mean": 0.9999999694046687,
+      "min": 0.9999999640890431
+    },
+    "null_rows": 0,
+    "populated_rows": 3,
+    "population_percentage": 100.0,
+    "unique_model_id_count": 1,
+    "vector_field": "embedding_image"
+  },
+  "lance_uri": "/home/vis60/cosmos_curator_local_workspace/c7/clips.lance",
+  "lance_version": 5,
+  "milestone": "C7",
+  "modalities_present": [
+    "text",
+    "image"
+  ],
+  "modalities_requested": [
+    "text",
+    "image"
+  ],
+  "model_provenance": {
+    "image": {
+      "checkpoint": "facebook/dinov2-small",
+      "dimension": 384,
+      "model_family": "DINOv2",
+      "normalization": "L2",
+      "pooling": "native Curator image pooling",
+      "registry_key": "image"
+    },
+    "source": "pinned Cosmos Curator v2.9.0 native embeddings contract",
+    "text": {
+      "checkpoint": "BAAI/bge-small-en-v1.5",
+      "dimension": 384,
+      "model_family": "BGE",
+      "normalization": "L2",
+      "pooling": "native Curator text pooling",
+      "registry_key": "text"
+    }
+  },
+  "read_only": true,
+  "row_alignment": true,
+  "row_count": 3,
+  "schema": {
+    "embedding_image": {
+      "dimension": 384,
+      "dtype": "float32",
+      "type": "fixed_size_list<item: float>[384]"
+    },
+    "embedding_image_model_id": {
+      "type": "string"
+    },
+    "embedding_text_model_id": {
+      "type": "string"
+    },
+    "embedding_text_subtask": {
+      "dimension": 384,
+      "dtype": "float32",
+      "type": "fixed_size_list<item: float>[384]"
+    },
+    "embedding_text_task": {
+      "dimension": 384,
+      "dtype": "float32",
+      "type": "fixed_size_list<item: float>[384]"
+    },
+    "fields": {
+      "action_data_uri": "large_string",
+      "camera_motion_annotation": "large_string",
+      "clip_id": "string",
+      "clip_uri": "large_string",
+      "embedding_image": "fixed_size_list<item: float>[384]",
+      "embedding_image_model_id": "string",
+      "embedding_text_model_id": "string",
+      "embedding_text_subtask": "fixed_size_list<item: float>[384]",
+      "embedding_text_task": "fixed_size_list<item: float>[384]",
+      "end_ns": "int64",
+      "episode_from_timestamp": "double",
+      "episode_id": "string",
+      "episode_index": "int32",
+      "frame_end": "int32",
+      "frame_start": "int32",
+      "media_contract_version": "int32",
+      "native_fps": "double",
+      "record_schema_version": "int32",
+      "source_dataset": "string",
+      "source_id": "string",
+      "span_group_id": "string",
+      "start_ns": "int64",
+      "subtask_index": "int32",
+      "subtask_name": "string",
+      "task_description": "large_string",
+      "task_index": "int32",
+      "task_name": "string",
+      "view_name": "string"
+    }
+  },
+  "source_dataset_values": [
+    "droid_lerobot"
+  ],
+  "span_group_ids": [
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857",
+    "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857"
+  ],
+  "status": "PASS",
+  "text": {
+    "subtask": {
+      "applicable_rows": 3,
+      "failed_rows": 0,
+      "finite_values": 1152,
+      "model_id_consistent": true,
+      "model_id_field": "embedding_text_model_id",
+      "model_id_values": [
+        "baa06ef6e74c42d0c4809fba8cf3782fc30d3f2bec668c7a66d2e478f4037acf"
+      ],
+      "nonfinite_values": 0,
+      "norm_statistics": {
+        "max": 0.9999999966990715,
+        "mean": 0.9999999966990715,
+        "min": 0.9999999966990715
+      },
+      "null_rows": 0,
+      "populated_rows": 3,
+      "population_percentage": 100.0,
+      "unique_model_id_count": 1,
+      "vector_field": "embedding_text_subtask"
+    },
+    "task": {
+      "applicable_rows": 3,
+      "failed_rows": 0,
+      "finite_values": 1152,
+      "model_id_consistent": true,
+      "model_id_field": "embedding_text_model_id",
+      "model_id_values": [
+        "baa06ef6e74c42d0c4809fba8cf3782fc30d3f2bec668c7a66d2e478f4037acf"
+      ],
+      "nonfinite_values": 0,
+      "norm_statistics": {
+        "max": 0.9999999966990715,
+        "mean": 0.9999999966990715,
+        "min": 0.9999999966990715
+      },
+      "null_rows": 0,
+      "populated_rows": 3,
+      "population_percentage": 100.0,
+      "unique_model_id_count": 1,
+      "vector_field": "embedding_text_task"
+    }
+  },
+  "views": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ],
+  "warnings": [
+    "C7 validates native text/image embeddings only; C8 similarity and fusion are not executed.",
+    "Stored model IDs may be native result-identity digests rather than literal checkpoint names."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "milestone": "C0",
+  "status": "BLOCKED",
+  "validator": "standard-library-only",
+  "formal_json_schema_validation": "DEFERRED_TO_C1",
+  "repository": "C:\\Users\\vis60\\OneDrive\\Desktop\\Physical_AI_NVIDIA_Isaac_Holoscan_MONAI_demo",
+  "head": "21a832f4ccc856789beb201cc9bb688a4a9fcc11",
+  "branch": "main",
+  "tests": [
+    {
+      "id": "C0-T02",
+      "status": "PASS",
+      "details": "All required directories exist."
+    },
+    {
+      "id": "C0-T02-files",
+      "status": "PASS",
+      "details": "All required files exist."
+    },
+    {
+      "id": "C0-T03",
+      "status": "PASS",
+      "details": "All contracts and configuration parse as JSON."
+    },
+    {
+      "id": "C0-T04",
+      "status": "PASS",
+      "details": "Schema metadata is present; full formal validation is deferred to C1."
+    },
+    {
+      "id": "C0-T05",
+      "status": "PASS",
+      "details": "C0-C13 are documented."
+    },
+    {
+      "id": "C0-T10",
+      "status": "PASS",
+      "details": "QG01-QG14 are documented."
+    },
+    {
+      "id": "C0-T06",
+      "status": "PASS",
+      "details": "DROID-100 is the only authorized dataset."
+    },
+    {
+      "id": "C0-T07",
+      "status": "PASS",
+      "details": "No dataset, model, media, container, or binary artifacts are in the extension."
+    },
+    {
+      "id": "C0-T08",
+      "status": "PASS",
+      "details": "Pre-existing tracked-file SHA-256 manifest matches."
+    },
+    {
+      "id": "C0-T09",
+      "status": "PASS",
+      "details": "HEAD, branch, and pre-existing worktree state are unchanged."
+    },
+    {
+      "id": "C0-T11",
+      "status": "PASS",
+      "details": "Public sources, licensing uncertainty, and integration assumptions are recorded."
+    },
+    {
+      "id": "C0-T12",
+      "status": "PASS",
+      "details": "Extension-local ignore policy covers generated artifacts and preserves required evidence."
+    },
+    {
+      "id": "C0-T13",
+      "status": "FAIL",
+      "details": "Unexpected implementation files: ['scripts\\\\validate_c1.py']"
+    },
+    {
+      "id": "C0-T14",
+      "status": "PASS",
+      "details": "Repository baseline and validation evidence are persisted."
+    },
+    {
+      "id": "C0-T01",
+      "status": "PASS",
+      "details": "Repository root and HEAD are identified in the baseline."
+    },
+    {
+      "id": "C0-T15",
+      "status": "FAIL",
+      "details": "One or more mandatory static checks failed."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 2,
+    "skipped_or_deferred": 0
+  },
+  "deferred_runtime_tests": [
+    "DROID schema inspection",
+    "Cosmos Curator",
+    "Lance",
+    "Ray Data",
+    "embeddings",
+    "recovery",
+    "benchmarks"
+  ],
+  "execution_restrictions": {
+    "packages_installed": false,
+    "virtual_environment_created": false,
+    "datasets_downloaded": false,
+    "models_downloaded": false,
+    "gpu_workloads_executed": false,
+    "containers_started": false,
+    "git_commits_created": false,
+    "git_pushes_performed": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physical-ai-data-curation/contracts/episode.schema.json",
+  "title": "Canonical Episode",
+  "description": "Project-defined canonical episode interface; not a claim about raw DROID-100 conformance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["episode_id", "dataset_name", "dataset_version", "source_reference", "step_count", "language_instructions", "schema_version", "provenance"],
+  "properties": {
+    "episode_id": {"type": "string", "minLength": 1, "pattern": "^droid100:[A-Za-z0-9._:-]+$"},
+    "dataset_name": {"const": "DROID-100"},
+    "dataset_version": {"type": "string", "minLength": 1},
+    "source_reference": {"type": "string", "minLength": 1},
+    "step_count": {"type": "integer", "minimum": 0},
+    "language_instructions": {"type": "array", "items": {"type": "string"}},
+    "schema_version": {"const": "1.0.0"},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "metadata": {"type": ["object", "null"]}
+  },
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_dataset", "source_reference", "contract_version"],
+      "properties": {
+        "source_dataset": {"const": "DROID-100"},
+        "source_reference": {"type": "string", "minLength": 1},
+        "source_shard": {"type": ["string", "null"]},
+        "contract_version": {"const": "1.0.0"}
+      }
+    }
+  }
+}

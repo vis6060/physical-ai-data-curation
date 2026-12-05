@@ -1,0 +1,63 @@
+# Datasets and media
+data/raw/*
+data/interim/*
+data/processed/*
+*.rlds
+*.tfrecord*
+*.mp4
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+*.png
+*.webm
+
+# Lance, Arrow, embeddings and generated outputs
+*.lance
+*.arrow
+*.parquet
+*.npy
+*.npz
+outputs/*
+benchmarks/*
+**/generated/
+**/artifacts/
+
+# Models, caches and environments
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+models/
+weights/
+checkpoints/
+.cache/
+.nv/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Runtime files and secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+ray_results/
+ray_tmp/
+*.log
+*.tmp
+
+# Preserve C0 structure and evidence placeholders
+!.gitkeep
+!README.md
+!AGENTS.md
+!docs/**
+!contracts/**
+!configs/**
+!scripts/**
+!tests/**
+!evidence/**

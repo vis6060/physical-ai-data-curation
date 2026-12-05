@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "embeddings",
+  "clips_lance_uri": "/config/c7/clips.lance",
+  "storage_profile": "default",
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "text": {
+    "num_gpus": 0.25,
+    "batch_size": 256
+  },
+  "image": {
+    "num_gpus": 1.0,
+    "batch_size": 64,
+    "read_concurrency": 32,
+    "num_cpus": 2.0,
+    "memory_gb": 8.0
+  },
+  "action": {
+    "num_cpus": 1.0,
+    "batch_size": 256,
+    "read_concurrency": 32,
+    "pca_sample_size": 50000
+  },
+  "model_weights_path": "/config/models",
+  "staging_root_uri": null,
+  "parquet_rows_per_file": 4096,
+  "max_fragments": null
+}

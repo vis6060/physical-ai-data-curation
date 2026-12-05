@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physical-ai-data-curation/contracts/clip.schema.json",
+  "title": "Canonical Video Clip",
+  "description": "A clip retains source episode and step-range traceability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["clip_id", "episode_id", "camera_view", "start_step", "end_step_exclusive", "media_reference", "frame_count", "timing_metadata", "source_provenance", "schema_version"],
+  "properties": {
+    "clip_id": {"type": "string", "minLength": 1},
+    "episode_id": {"type": "string", "minLength": 1},
+    "camera_view": {"type": "string", "minLength": 1},
+    "start_step": {"type": "integer", "minimum": 0},
+    "end_step_exclusive": {"type": "integer", "minimum": 1},
+    "media_reference": {"type": "string", "minLength": 1},
+    "frame_count": {"type": "integer", "minimum": 0},
+    "timing_metadata": {"type": "object", "additionalProperties": true},
+    "source_provenance": {"type": "object", "additionalProperties": true},
+    "schema_version": {"const": "1.0.0"}
+  }
+}

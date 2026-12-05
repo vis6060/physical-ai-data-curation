@@ -1,0 +1,99 @@
+{
+  "milestone": "C2",
+  "evidence_source": [
+    "evidence/C2_PC_EVIDENCE.txt",
+    "evidence/C2_DROID100_SHA256.txt",
+    "evidence/C2_METADATA_INSPECTION.txt"
+  ],
+  "source": {
+    "official_bucket": "gs://gresearch/robotics/droid_100",
+    "identity_note": "The official DROID-100 bucket contains TFDS metadata whose internal dataset name is r2d2_faceblur; this is not evidence that a different dataset was downloaded."
+  },
+  "local_runtime": {
+    "path": "/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100",
+    "inside_onedrive_repository": false,
+    "inside_git_repository": false,
+    "approximate_size": "2.1G",
+    "size_bytes": 2192615094
+  },
+  "packaging": {
+    "total_files": 33,
+    "tfrecord_shards": 31,
+    "metadata_files": ["dataset_info.json", "features.json"],
+    "format": "tfrecord",
+    "version_directory": "1.0.0"
+  },
+  "metadata": {
+    "internal_dataset_name": "r2d2_faceblur",
+    "version": "1.0.0",
+    "split": "train",
+    "split_num_bytes": 2192594069,
+    "shard_lengths": [2, 5, 4, 2, 3, 2, 1, 4, 3, 1, 1, 3, 4, 7, 2, 6, 3, 2, 5, 2, 2, 3, 5, 6, 2, 2, 4, 5, 3, 2, 4],
+    "shard_lengths_count": 31,
+    "example_count_from_shard_lengths": 100,
+    "metadata_top_level_keys": ["fileFormat", "moduleName", "name", "releaseNotes", "splits", "version"],
+    "split_filepath_template": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}"
+  },
+  "verified_feature_structure": {
+    "top_level_keys": ["featuresDict", "pythonClassName"],
+    "episode_metadata": {
+      "file_path": {"dtype": "string", "shape": [], "description": "Path to the original data file."},
+      "recording_folderpath": {"dtype": "string", "shape": [], "description": "Path to the folder of recordings."}
+    },
+    "steps_sequence": {
+      "sequence_length": "-1",
+      "action": {"dtype": "float64", "shape": [7], "description": "6 joint velocities and 1 gripper position"},
+      "action_dict": {
+        "cartesian_position": {"dtype": "float64", "shape": [6]},
+        "cartesian_velocity": {"dtype": "float64", "shape": [6]},
+        "gripper_position": {"dtype": "float64", "shape": [1]},
+        "gripper_velocity": {"dtype": "float64", "shape": [1]},
+        "joint_position": {"dtype": "float64", "shape": [7]},
+        "joint_velocity": {"dtype": "float64", "shape": [7]}
+      },
+      "discount": {"dtype": "float32", "shape": [], "description": "Discount if provided, default to 1."},
+      "is_first": {"dtype": "bool", "shape": []},
+      "is_last": {"dtype": "bool", "shape": []},
+      "is_terminal": {"dtype": "bool", "shape": []},
+      "language_instruction": {"dtype": "string", "shape": []},
+      "language_instruction_2": {"dtype": "string", "shape": []},
+      "language_instruction_3": {"dtype": "string", "shape": []},
+      "observation": {
+        "cartesian_position": {"dtype": "float64", "shape": [6]},
+        "exterior_image_1_left": {"dtype": "uint8", "encoding_format": "jpeg", "shape": [180, 320, 3]},
+        "exterior_image_2_left": {"dtype": "uint8", "encoding_format": "jpeg", "shape": [180, 320, 3]},
+        "gripper_position": {"dtype": "float64", "shape": [1]},
+        "joint_position": {"dtype": "float64", "shape": [7]},
+        "wrist_image_left": {"dtype": "uint8", "encoding_format": "jpeg", "shape": [180, 320, 3]}
+      },
+      "reward": {"dtype": "float32", "shape": [], "description": "Reward if provided, 1 on final step for demos."}
+    }
+  },
+  "integrity": {
+    "manifest_path": "evidence/C2_DROID100_SHA256.txt",
+    "sha256_manifest_entries": 33,
+    "metadata_and_all_shards_in_manifest": true,
+    "hashes_recomputed_by_codex": false
+  },
+  "unverified_for_c3": [
+    "TFRecord payload decoding and actual record-level values",
+    "episode-versus-example semantics beyond the metadata shardLengths total",
+    "timestamp field availability and timing semantics",
+    "action units, coordinate frames, robot identity and calibration semantics",
+    "image content, frame alignment and media decoding fidelity",
+    "optional-field population and null/missing rates",
+    "dataset license terms and redistribution permissions"
+  ],
+  "restrictions": {
+    "official_droid_subset_downloaded": true,
+    "full_droid_dataset_downloaded": false,
+    "alternate_dataset_downloaded": false,
+    "model_weights_downloaded": false,
+    "cosmos_curator_pipeline_executed": false,
+    "ray_started": false,
+    "gpu_workload_executed": false,
+    "lance_dataset_written": false,
+    "droid_adapter_implemented": false,
+    "c3_through_c13_executed": false
+  }
+}

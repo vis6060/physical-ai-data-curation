@@ -1,0 +1,88 @@
+{
+  "milestone": "C4",
+  "status": "COMPLETE / PASS",
+  "tests_passed": 16,
+  "tests_unverified": 0,
+  "tests": [
+    {
+      "id": "C4-PC-01",
+      "result": "PASS",
+      "detail": "Evidence files present: ['C4_UPSTREAM_INTEGRATION.json', 'C4_BRIDGE_SUMMARY.json', 'C4_BRIDGE_SUMMARY.txt', 'C4_CURATOR_TEMPLATE.yaml', 'C4_CURATOR_RENDERED.yaml', 'C4_CURATOR_CONFIG_VALIDATION.txt', 'C4_CURATOR_UPSTREAM_HEAD.txt', 'C4_CURATOR_RUN.txt', 'C4_CURATOR_RUN_SUMMARY.json', 'C4_CURATOR_ERRORS.json', 'C4_CURATOR_RESULT.json']"
+    },
+    {
+      "id": "C4-PC-02",
+      "result": "PASS",
+      "detail": "Pinned upstream commit recorded."
+    },
+    {
+      "id": "C4-PC-03",
+      "result": "PASS",
+      "detail": "Native robot-action-split found."
+    },
+    {
+      "id": "C4-PC-04",
+      "result": "PASS",
+      "detail": "Three deterministic sample episodes exported."
+    },
+    {
+      "id": "C4-PC-04A",
+      "result": "PASS",
+      "detail": "839 selected data rows recorded; metadata rows are excluded."
+    },
+    {
+      "id": "C4-PC-05",
+      "result": "PASS",
+      "detail": "Nominal 15 Hz provenance recorded."
+    },
+    {
+      "id": "C4-PC-05A",
+      "result": "PASS",
+      "detail": "LeRobot writer FPS is the required Python int 15."
+    },
+    {
+      "id": "C4-PC-06",
+      "result": "PASS",
+      "detail": "All three image streams preserved."
+    },
+    {
+      "id": "C4-PC-06A",
+      "result": "PASS",
+      "detail": "LeRobot video features and use_videos=True recorded."
+    },
+    {
+      "id": "C4-PC-06B",
+      "result": "PASS",
+      "detail": "LeRobot generated at least one MP4 file."
+    },
+    {
+      "id": "C4-PC-07",
+      "result": "PASS",
+      "detail": "Evidence excludes full image payloads."
+    },
+    {
+      "id": "C4-PC-08",
+      "result": "PASS",
+      "detail": "Native pipeline kind cross-checked across result, rendered config, template, and run log."
+    },
+    {
+      "id": "C4-PC-09",
+      "result": "PASS",
+      "detail": "Native configuration validation and rendered configuration are evidenced."
+    },
+    {
+      "id": "C4-PC-10",
+      "result": "PASS",
+      "detail": "Native Curator runtime completed successfully. Independent process_exit_code field absent; successful completion is cross-checked from run summary, completion log, PASS result, and empty error report."
+    },
+    {
+      "id": "C4-PC-11",
+      "result": "PASS",
+      "detail": "Pinned upstream commit cross-checked against the recorded Curator checkout HEAD."
+    },
+    {
+      "id": "C4-PC-12",
+      "result": "PASS",
+      "detail": "Repository milestone status documents C5-C13 as NOT_STARTED; this does not infer external workload absence from file absence."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "milestone": "C3",
+  "status": "COMPLETE / PASS",
+  "tests_passed": 39,
+  "tests_failed": 0,
+  "tests_unverified": 0,
+  "parent_head": "21a832f4ccc856789beb201cc9bb688a4a9fcc11",
+  "expected_parent_head": "21a832f4ccc856789beb201cc9bb688a4a9fcc11",
+  "tests": [
+    {
+      "id": "C3-T01",
+      "result": "PASS",
+      "detail": "C2 closeout confirms COMPLETE / PASS."
+    },
+    {
+      "id": "C3-T02",
+      "result": "PASS",
+      "detail": "All required C3 implementation files exist."
+    },
+    {
+      "id": "C3-T03",
+      "result": "PASS",
+      "detail": "All five PC runtime evidence files exist."
+    },
+    {
+      "id": "C3-T04",
+      "result": "PASS",
+      "detail": "C3_PC_VALIDATION.json and C3_PC_SUMMARY.txt both report PASS."
+    },
+    {
+      "id": "C3-T05",
+      "result": "PASS",
+      "detail": "DROID-100 version 1.0.0, train is consistent across evidence."
+    },
+    {
+      "id": "C3-T06",
+      "result": "PASS",
+      "detail": "100 episodes decoded."
+    },
+    {
+      "id": "C3-T07",
+      "result": "PASS",
+      "detail": "Episode summary records: 100."
+    },
+    {
+      "id": "C3-T08",
+      "result": "PASS",
+      "detail": "100 unique SHA-256-scoped episode IDs recorded."
+    },
+    {
+      "id": "C3-T09",
+      "result": "PASS",
+      "detail": "Total steps: 32,212."
+    },
+    {
+      "id": "C3-T10",
+      "result": "PASS",
+      "detail": "Minimum episode steps: 13."
+    },
+    {
+      "id": "C3-T11",
+      "result": "PASS",
+      "detail": "Maximum episode steps: 1,627."
+    },
+    {
+      "id": "C3-T12",
+      "result": "PASS",
+      "detail": "PASS plus zero runtime errors; the C3 harness treats non-contiguous step indexes as errors."
+    },
+    {
+      "id": "C3-T13",
+      "result": "PASS",
+      "detail": "Boundary validation PASS."
+    },
+    {
+      "id": "C3-T14",
+      "result": "PASS",
+      "detail": "Action field signature persisted."
+    },
+    {
+      "id": "C3-T15",
+      "result": "PASS",
+      "detail": "Action shape: [7]."
+    },
+    {
+      "id": "C3-T16",
+      "result": "PASS",
+      "detail": "Action dtype: float64."
+    },
+    {
+      "id": "C3-T17",
+      "result": "PASS",
+      "detail": "Action and action_dict signatures both persisted."
+    },
+    {
+      "id": "C3-T18",
+      "result": "PASS",
+      "detail": "Three expected image fields observed."
+    },
+    {
+      "id": "C3-T19",
+      "result": "PASS",
+      "detail": "Image shape: [180, 320, 3]."
+    },
+    {
+      "id": "C3-T20",
+      "result": "PASS",
+      "detail": "Image dtype: uint8."
+    },
+    {
+      "id": "C3-T21",
+      "result": "PASS",
+      "detail": "Three language fields decoded."
+    },
+    {
+      "id": "C3-T22",
+      "result": "PASS",
+      "detail": "Reward and discount signatures persisted."
+    },
+    {
+      "id": "C3-T23",
+      "result": "PASS",
+      "detail": "State and observation signatures persisted."
+    },
+    {
+      "id": "C3-T24",
+      "result": "PASS",
+      "detail": "Canonical episode and steps retain source provenance."
+    },
+    {
+      "id": "C3-T25",
+      "result": "PASS",
+      "detail": "Canonical sample contains image metadata only; no pixel payload."
+    },
+    {
+      "id": "C3-T26",
+      "result": "PASS",
+      "detail": "Non-finite numeric value count: 0."
+    },
+    {
+      "id": "C3-T27",
+      "result": "PASS",
+      "detail": "Runtime error count: 0."
+    },
+    {
+      "id": "C3-T28",
+      "result": "PASS",
+      "detail": "GPU_USED=NO."
+    },
+    {
+      "id": "C3-T29",
+      "result": "PASS",
+      "detail": "RAY_STARTED=NO."
+    },
+    {
+      "id": "C3-T30",
+      "result": "PASS",
+      "detail": "COSMOS_CURATOR_EXECUTED=NO."
+    },
+    {
+      "id": "C3-T31",
+      "result": "PASS",
+      "detail": "LANCE_DATASET_WRITTEN=NO."
+    },
+    {
+      "id": "C3-T32",
+      "result": "PASS",
+      "detail": "C4_EXECUTED=NO."
+    },
+    {
+      "id": "C3-T33",
+      "result": "PASS",
+      "detail": "Adapter uses deterministic SHA-256 ID logic."
+    },
+    {
+      "id": "C3-T34",
+      "result": "PASS",
+      "detail": "Adapter contains no dataset download logic."
+    },
+    {
+      "id": "C3-T35",
+      "result": "PASS",
+      "detail": "Adapter contains no hard-coded user runtime path."
+    },
+    {
+      "id": "C3-T36",
+      "result": "PASS",
+      "detail": "Parent HEAD: 21a832f4ccc856789beb201cc9bb688a4a9fcc11."
+    },
+    {
+      "id": "C3-T37",
+      "result": "PASS",
+      "detail": "No Git commit or push occurred."
+    },
+    {
+      "id": "C3-T38",
+      "result": "PASS",
+      "detail": "C4-C13 remain NOT_STARTED."
+    },
+    {
+      "id": "C3-T39",
+      "result": "PASS",
+      "detail": "C3 validation report persisted by this script."
+    }
+  ],
+  "observed": {
+    "dataset": "DROID-100",
+    "version": "1.0.0",
+    "split": "train",
+    "episodes": 100,
+    "total_steps": 32212,
+    "min_steps": 13,
+    "max_steps": 1627,
+    "unique_episode_ids": 100,
+    "action": {
+      "shape": [
+        7
+      ],
+      "dtype": "float64"
+    },
+    "image_fields": [
+      "exterior_image_1_left",
+      "exterior_image_2_left",
+      "wrist_image_left"
+    ],
+    "image_shape": [
+      180,
+      320,
+      3
+    ],
+    "image_dtype": "uint8",
+    "language_fields": [
+      "language_instruction",
+      "language_instruction_2",
+      "language_instruction_3"
+    ],
+    "boundary_validation": "PASS",
+    "nonfinite_numeric_values": 0,
+    "runtime_errors": 0
+  },
+  "restriction_markers": {
+    "gpu_used": "NO",
+    "ray_started": "NO",
+    "cosmos_curator_executed": "NO",
+    "lance_dataset_written": "NO",
+    "c4_executed": "NO"
+  },
+  "validation_errors": []
+}

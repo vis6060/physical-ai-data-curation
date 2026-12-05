@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physical-ai-data-curation/contracts/step.schema.json",
+  "title": "Canonical Robot Step",
+  "description": "Project-defined canonical step interface with explicit optionality and provenance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["episode_id", "step_index", "observations", "robot_state", "action", "boundary_flags", "timestamp", "provenance"],
+  "properties": {
+    "episode_id": {"type": "string", "minLength": 1},
+    "step_index": {"type": "integer", "minimum": 0},
+    "observations": {"type": "object", "additionalProperties": true},
+    "robot_state": {"type": ["object", "null"], "additionalProperties": true},
+    "action": {"type": ["object", "null"], "additionalProperties": true},
+    "boundary_flags": {"type": "object", "additionalProperties": false, "properties": {"is_first": {"type": "boolean"}, "is_last": {"type": "boolean"}, "is_terminal": {"type": "boolean"}}},
+    "timestamp": {"type": ["number", "string", "null"]},
+    "provenance": {"type": "object", "additionalProperties": true}
+  }
+}

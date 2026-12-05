@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "robot-action-split",
+  "input": {
+    "uris": [
+      "/config/c4/droid_lerobot"
+    ],
+    "source_dataset": "droid_lerobot",
+    "limit": null
+  },
+  "split": {
+    "min_duration_s": 0.4,
+    "max_duration_s": 40.0,
+    "skip_labels": [
+      "no action",
+      "no actions"
+    ],
+    "skip_label_prefixes": [
+      "hold",
+      "adjust"
+    ],
+    "skip_label_substrings": [
+      "idle"
+    ],
+    "max_keep_per_description": 3,
+    "dedup_prefer_min_s": 5.0,
+    "dedup_prefer_max_s": 10.0
+  },
+  "output": {
+    "media_root": "/config/c4/output/lerobot-clips",
+    "lance_uri": "/config/c4/output/lerobot-clips/lance/clips.lance",
+    "action_format": "bin",
+    "video_bitrate": "2M",
+    "views": []
+  },
+  "execution": {
+    "storage_profile": "default",
+    "output_storage_profile": "default",
+    "cut_cpus": 4.0,
+    "discovery_workers": 4,
+    "max_segments_per_batch": 50,
+    "cut_attempts": 3,
+    "media_write_attempts": 3,
+    "storage_attempts": 3,
+    "clips_per_publish_batch": 8000,
+    "progress": false,
+    "tmp_dir": null,
+    "ray_data": true
+  }
+}

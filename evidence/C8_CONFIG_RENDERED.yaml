@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "kind": "curate",
+  "clips_lance_uri": "/config/c8/clips.lance",
+  "storage_profile": "default",
+  "weights": {
+    "subtask": 0.75,
+    "image": 0.25,
+    "action": 0.0
+  },
+  "target": {
+    "target_count": 2,
+    "target_fraction": null
+  },
+  "within_group_order": "farthest",
+  "target_mean_cluster_rows": 200000,
+  "fit_sample_rows": 4000000,
+  "kmeans_random_state": 42,
+  "fairness_residual_seed": 0,
+  "dedup_eps": 0.01,
+  "dedup_concurrency": 1,
+  "merge_theta_task": 0.95,
+  "subtask_clusters": 1
+}

@@ -1,0 +1,201 @@
+==================================================
+C1 PC EXECUTION EVIDENCE
+==================================================
+2026-12-03T13:27:53-05:00
+
+=== PROJECT BASELINE ===
+/mnt/c/Users/vis60/OneDrive/Desktop/Physical_AI_NVIDIA_Isaac_Holoscan_MONAI_demo
+main
+21a832f4ccc856789beb201cc9bb688a4a9fcc11
+ M README.md
+ M isaac/create_healthcare_or_scene.py
+ M outputs/benchmark_summary.json
+ M outputs/cuda_environment.json
+ M outputs/edge_audit_log.json
+ M outputs/gpu_benchmark.json
+ M outputs/holoscan_audit_log.json
+ M outputs/synthetic_data_metadata.json
+ M outputs/training_metrics.json
+ M src/check_cuda_environment.py
+ M src/create_healthcare_or_scene.py
+ M src/holoscan_pipeline.py
+ M src/render_usd_preview.py
+ M src/summarize_benchmarks.py
+?? physical-ai-data-curation/
+
+=== WSL / OS ===
+Linux DeepLearner 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+x86_64
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+=== CPU ===
+32
+Architecture:                         x86_64
+CPU(s):                               32
+On-line CPU(s) list:                  0-31
+Model name:                           13th Gen Intel(R) Core(TM) i9-13900K
+NUMA node0 CPU(s):                    0-31
+
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi       4.8Gi       545Mi        37Mi        25Gi        25Gi
+Swap:          8.0Gi       306Mi       7.7Gi
+
+=== DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   93G  864G  10% /
+Filesystem     Type  1K-blocks     Used Available Use% Mounted on
+/dev/sdd       ext4 1055762868 97035084 905024312  10% /
+
+=== NVIDIA GPU ===
+Thu Dec  3 13:27:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.73.04              KMD Version: 621.40        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        On  |   00000000:01:00.0 Off |                  Off |
+| 46%   28C    P0             53W /  450W |       0MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== DOCKER / NVIDIA TOOLKIT INSPECTION ONLY ===
+Docker version 28.4.0, build d8eb465
+github.com/docker/buildx v0.28.0-desktop.1 8ad457cf5e291fcb7152ef6946162cc811a2fb29
+NVIDIA Container Toolkit CLI version 1.20.2
+commit: adbd28c39b60f8eb7e03115b5ac61e58703f0ce7
+
+=== PIXI ===
+/home/vis60/.pixi/bin/pixi
+pixi 0.85.0
+
+=== COSMOS CURATOR v2.9.0 ===
+REMOTE:
+origin	https://github.com/NVIDIA/cosmos-curator.git (fetch)
+origin	https://github.com/NVIDIA/cosmos-curator.git (push)
+TAG:
+v2.9.0
+COMMIT:
+84f54d844bfc6fdf839848f6644f3fc893f52209
+STATUS:
+SUBMODULES:
+ f6a9df3506d034afb0b2cba739907844ffc3ee9f cosmos-xenna (v0.5.8-5-gf6a9df3)
+
+=== UPSTREAM MANIFEST HASHES ===
+8b32e0aedc01b9947323ef02d1480a5b437cd87b7771d6c02f8bb9bc275a0cbf  pixi.toml
+97a9c5cc0272d74db124a626a5a8d52f8cd381aac6abfcf18bbc21be225bbd04  pixi.lock
+e186a6e2cfbe306d8a9a9a782864e062d6521fa9f2e9bf3a5cfd5b5875926318  pyproject.toml
+
+=== INSTALLED ENVIRONMENT ===
+--- Python ---
+3.13.14 | packaged by conda-forge | (main, Jun 12 2026, 09:50:25) [GCC 14.3.0]
+/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/.pixi/envs/dev/bin/python
+--- Cosmos Curator distribution ---
+2.9.0
+--- Cosmos Curator import ---
+COSMOS_CURATOR_IMPORT_OK
+--- Curator Next import ---
+CURATOR_NEXT_IMPORT_OK
+--- Ray ---
+2.59.0
+--- PyArrow ---
+25.0.0
+--- Lance / pylance ---
+pylance distribution: 13.0.0
+LANCE_IMPORT_OK
+--- CLI ---
+ WARN Encountered 2 warnings while parsing the manifest:
+  ⚠ the `platform` field is deprecated; use `subdir` instead
+    ╭─[/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/pixi.toml:9:31]
+  8 │     "osx-arm64",
+  9 │     { name = "linux-64-cuda", platform = "linux-64", cuda = "13.0.3", glibc = "2.35" },
+    ·                               ────┬───
+    ·                                   ╰── replace this with 'subdir'
+ 10 │     { name = "linux-aarch64-cuda", platform = "linux-aarch64", cuda = "13.0.3", glibc = "2.35" },
+    ╰────
+
+  ⚠ the `platform` field is deprecated; use `subdir` instead
+    ╭─[/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/pixi.toml:10:36]
+  9 │     { name = "linux-64-cuda", platform = "linux-64", cuda = "13.0.3", glibc = "2.35" },
+ 10 │     { name = "linux-aarch64-cuda", platform = "linux-aarch64", cuda = "13.0.3", glibc = "2.35" },
+    ·                                    ────┬───
+    ·                                        ╰── replace this with 'subdir'
+ 11 │ ]
+    ╰────
+
+✨ Pixi task (cosmos-curator in dev): python -m cosmos_curator.client.cli --help
+                                                                                                                                                                                                             
+ Usage: python -m cosmos_curator.client.cli [OPTIONS] COMMAND [ARGS]...                                                                                                                                      
+                                                                                                                                                                                                             
+╭─ Options ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ --help          Show this message and exit.                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ image     Image Build Functionalities                                                                                                                                                                     │
+│ local     Local Functionalities                                                                                                                                                                           │
+│ nvcf      NVCF Functionalities                                                                                                                                                                            │
+│ pipeline  Pipeline Config Tooling                                                                                                                                                                         │
+│ slurm     Slurm Functionalities                                                                                                                                                                           │
+│ view      Viewer Functionalities                                                                                                                                                                          │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+=== RESTRICTIONS ATTESTATION ===
+DROID_100_DOWNLOADED=NO
+OTHER_DATASET_DOWNLOADED=NO
+MODEL_WEIGHTS_DOWNLOADED=NO
+DOCKER_IMAGE_PULLED=NO
+DOCKER_IMAGE_BUILT=NO
+DOCKER_CONTAINER_STARTED=NO
+RAY_RUNTIME_STARTED=NO
+GPU_COMPUTE_EXECUTED=NO
+EMBEDDINGS_GENERATED=NO
+LANCE_DATASET_WRITTEN=NO
+DROID_ADAPTER_IMPLEMENTED=NO
+C2_EXECUTED=NO
+C3_C13_EXECUTED=NO
+GIT_COMMIT_CREATED=NO
+GIT_PUSH_PERFORMED=NO
+
+=== FINAL PROJECT STATE ===
+main
+21a832f4ccc856789beb201cc9bb688a4a9fcc11
+ M README.md
+ M isaac/create_healthcare_or_scene.py
+ M outputs/benchmark_summary.json
+ M outputs/cuda_environment.json
+ M outputs/edge_audit_log.json
+ M outputs/gpu_benchmark.json
+ M outputs/holoscan_audit_log.json
+ M outputs/synthetic_data_metadata.json
+ M outputs/training_metrics.json
+ M src/check_cuda_environment.py
+ M src/create_healthcare_or_scene.py
+ M src/holoscan_pipeline.py
+ M src/render_usd_preview.py
+ M src/summarize_benchmarks.py
+?? physical-ai-data-curation/
+
+C1_PC_EXECUTION_COMPLETE=YES

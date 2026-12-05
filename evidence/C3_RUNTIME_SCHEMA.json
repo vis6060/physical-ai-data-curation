@@ -1,0 +1,47 @@
+{
+  "dataset_name": "DROID-100",
+  "dataset_version": "1.0.0",
+  "split": "train",
+  "action_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'float64'>\", \"shape\": [7]}"
+  ],
+  "action_dict_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"cartesian_position\", \"shape\": [6]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"cartesian_velocity\", \"shape\": [6]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"gripper_position\", \"shape\": [1]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"gripper_velocity\", \"shape\": [1]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"joint_position\", \"shape\": [7]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"joint_velocity\", \"shape\": [7]}"
+  ],
+  "state_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"cartesian_position\", \"shape\": [6]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"gripper_position\", \"shape\": [1]}",
+    "{\"dtype\": \"<dtype: 'float64'>\", \"field\": \"joint_position\", \"shape\": [7]}"
+  ],
+  "image_keys": [
+    "exterior_image_1_left",
+    "exterior_image_2_left",
+    "wrist_image_left"
+  ],
+  "image_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'uint8'>\", \"field\": \"exterior_image_1_left\", \"shape\": [180, 320, 3]}",
+    "{\"dtype\": \"<dtype: 'uint8'>\", \"field\": \"exterior_image_2_left\", \"shape\": [180, 320, 3]}",
+    "{\"dtype\": \"<dtype: 'uint8'>\", \"field\": \"wrist_image_left\", \"shape\": [180, 320, 3]}"
+  ],
+  "language_fields": [
+    "language_instruction",
+    "language_instruction_2",
+    "language_instruction_3"
+  ],
+  "boundary_fields": [
+    "is_first",
+    "is_last",
+    "is_terminal"
+  ],
+  "reward_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'float32'>\", \"shape\": []}"
+  ],
+  "discount_shapes_dtypes": [
+    "{\"dtype\": \"<dtype: 'float32'>\", \"shape\": []}"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physical-ai-data-curation/contracts/quality_result.schema.json",
+  "title": "Quality Result",
+  "description": "Auditable result of one quality or curation rule evaluation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["entity_id", "entity_type", "rule_id", "rule_version", "status", "severity", "measured_value", "reason", "provenance"],
+  "properties": {
+    "entity_id": {"type": "string", "minLength": 1},
+    "entity_type": {"enum": ["episode", "step", "clip", "embedding", "run"]},
+    "rule_id": {"type": "string", "pattern": "^QG[0-9]{2}$"},
+    "rule_version": {"type": "string", "minLength": 1},
+    "status": {"enum": ["PASS", "WARN", "FAIL", "QUARANTINED", "SKIPPED"]},
+    "severity": {"enum": ["INFO", "LOW", "MEDIUM", "HIGH", "CRITICAL"]},
+    "measured_value": {"type": ["number", "string", "object", "null"]},
+    "reason": {"type": "string"},
+    "provenance": {"type": "object", "additionalProperties": true}
+  }
+}

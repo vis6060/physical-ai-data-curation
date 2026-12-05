@@ -1,0 +1,22 @@
+ WARN Encountered 2 warnings while parsing the manifest:
+  ⚠ the `platform` field is deprecated; use `subdir` instead
+    ╭─[/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/pixi.toml:9:31]
+  8 │     "osx-arm64",
+  9 │     { name = "linux-64-cuda", platform = "linux-64", cuda = "13.0.3", glibc = "2.35" },
+    ·                               ────┬───
+    ·                                   ╰── replace this with 'subdir'
+ 10 │     { name = "linux-aarch64-cuda", platform = "linux-aarch64", cuda = "13.0.3", glibc = "2.35" },
+    ╰────
+
+  ⚠ the `platform` field is deprecated; use `subdir` instead
+    ╭─[/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/pixi.toml:10:36]
+  9 │     { name = "linux-64-cuda", platform = "linux-64", cuda = "13.0.3", glibc = "2.35" },
+ 10 │     { name = "linux-aarch64-cuda", platform = "linux-aarch64", cuda = "13.0.3", glibc = "2.35" },
+    ·                                    ────┬───
+    ·                                        ╰── replace this with 'subdir'
+ 11 │ ]
+    ╰────
+
+✨ Pixi task (cosmos-curator in tools): python -m cosmos_curator.client.cli pipeline validate /home/vis60/cosmos_curator_local_workspace/c4/c4-droid-robot-action-split.yaml
+valid
+VALIDATE_EXIT_CODE=0

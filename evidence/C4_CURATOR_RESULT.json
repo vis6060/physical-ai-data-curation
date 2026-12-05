@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "curator_pipeline": "robot-action-split",
+  "source_dataset": "droid_lerobot",
+  "summary": {
+    "total": 3,
+    "succeeded": 3,
+    "failed": 0,
+    "outcomes": []
+  },
+  "lance_rows": 3,
+  "unique_span_groups": 1,
+  "unique_action_files": 1,
+  "camera_views": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ],
+  "task_names": [
+    "Put the marker in the pot"
+  ],
+  "media_and_action_references_valid": true,
+  "errors": [],
+  "coverage_note": "Two unlabeled source spans were dropped during discovery; three camera-view clips represent one retained labeled span."
+}

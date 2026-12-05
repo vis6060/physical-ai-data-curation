@@ -1,0 +1,341 @@
+==================================================
+ACTION BINARY REGISTRY
+==================================================
+115-    ),
+116-    "robomind_franka": ActionBinarySpec(
+117-        per_frame_fields=(
+118-            ActionFieldSpec(name="action", shape=(8,)),
+119-            ActionFieldSpec(name="state_joint_position", shape=(8,)),
+120-            ActionFieldSpec(name="state_end_effector", shape=(6,)),
+121-        ),
+122-    ),
+123-    "robomind_franka_dual": ActionBinarySpec(
+124-        per_frame_fields=(
+125-            ActionFieldSpec(name="action", shape=(16,)),
+126-            ActionFieldSpec(name="state_joint_position", shape=(16,)),
+127-            ActionFieldSpec(name="state_end_effector", shape=(12,)),
+128-        ),
+129-    ),
+130-    "robomind_ur": ActionBinarySpec(
+131-        per_frame_fields=(ActionFieldSpec(name="action", shape=(7,)),),
+132-    ),
+133-}
+134-
+135:ACTION_BINARY_SPEC_BY_DATASET: dict[str, str] = {
+136-    "libero_10": "libero",
+137-    "vitra_epic": "vitra_hand",
+138-    "libero_90": "libero",
+139-    "feb_08_500hr_lerobot_no_bframes": "mecka",
+140-    "mar_6_ego_dexterous_lerobot_no_bframes": "mecka",
+141-    "feb_08_500hr_lerobot_updated": "mecka",
+142-    "feb_15_1500hr_lerobot_no_bframes": "mecka",
+143-    "feb_23_1000hr_lerobot_no_bframes": "mecka",
+144-    "mar_02_1000hr_lerobot": "mecka",
+145-    "mar_09_4000hr_lerobot": "mecka",
+146-    "mar_16_7000hr_lerobot": "mecka",
+147-    "mar_30_9000hr_lerobot": "mecka",
+148-    "apr_03_lerobot": "mecka",
+149-    "apr_06_10000hr_lerobot": "mecka",
+150-    "20260509_46000h_everyday_mono_no_wrist_lerobot": "mecka",
+151-    "droid_lerobot": "droid_lerobot",
+152-    "droid_plus_lerobot_640x360_20260412": "droid_lerobot",
+153-    "droid_plus_lerobot_640x360_20260412_success": "droid_lerobot",
+154-    "robomind-franka": "robomind_franka",
+155-    "robomind_franka": "robomind_franka",
+156-    "robomind-franka-dual": "robomind_franka_dual",
+157-    "robomind_franka_dual": "robomind_franka_dual",
+158-    "robomind-ur": "robomind_ur",
+159-    "robomind_ur": "robomind_ur",
+160-}
+161-
+162-
+163-def get_action_binary_spec(source_dataset: str) -> ActionBinarySpec:
+164-    """Return the fixed-stride spec for *source_dataset*.
+165-
+166-    Raises ValueError for unregistered dataset names.
+167-    """
+168-    try:
+169:        spec_name = ACTION_BINARY_SPEC_BY_DATASET[source_dataset]
+170-        return ACTION_BINARY_SPECS[spec_name]
+171-    except KeyError as exc:
+172-        msg = f"No action-binary spec registered for source dataset {source_dataset!r}."
+173-        raise ValueError(msg) from exc
+174-
+175-
+176-def _build_header(
+177-    spec_name: str,
+178-    spec: ActionBinarySpec,
+179-    source_dataset: str,
+180-    num_frames: int,
+181-) -> bytes:
+182-    """Build the 1024-byte ACT2 binary header."""
+183-    per_frame_fields: list[dict[str, Any]] = []
+184-    byte_offset = 0
+185-    for field in spec.per_frame_fields:
+186-        per_frame_fields.append({"name": field.name, "shape": list(field.shape), "byte_offset": byte_offset})
+187-        byte_offset += field.value_count * _DTYPE.itemsize
+188-
+189-    per_clip_fields: list[dict[str, Any]] = []
+190-    byte_offset = 0
+191-    for field in spec.per_clip_fields:
+192-        per_clip_fields.append({"name": field.name, "shape": list(field.shape), "byte_offset": byte_offset})
+193-        byte_offset += field.value_count * _DTYPE.itemsize
+194-
+195-    per_clip_offset = _HEADER_SIZE + num_frames * spec.frame_record_size_bytes
+196-    header_obj = {
+197-        "dtype": _DTYPE.str,
+198-        "format_version": _VERSION,
+199-        "frame_data_offset": _HEADER_SIZE,
+200-        "frame_record_size_bytes": spec.frame_record_size_bytes,
+201-        "layout": "frame_major_with_per_clip_tail",
+202-        "num_frames": num_frames,
+203-        "per_clip_fields": per_clip_fields,
+204-        "per_clip_offset": per_clip_offset,
+205-        "per_clip_size_bytes": spec.per_clip_size_bytes,
+206-        "per_frame_fields": per_frame_fields,
+207-        "source_dataset": source_dataset,
+208-        "spec_name": spec_name,
+209-    }
+210-    header_bytes = json.dumps(header_obj, separators=(",", ":"), sort_keys=True).encode("utf-8")
+211-    if len(header_bytes) > _HEADER_SIZE - _HEADER_PREFIX_SIZE:
+212-        msg = f"ACT2 header is too large: {len(header_bytes)} bytes"
+213-        raise ValueError(msg)
+214-    prefix = MAGIC + len(header_bytes).to_bytes(4, "little", signed=False)
+215-    return prefix + header_bytes + bytes(_HEADER_SIZE - len(prefix) - len(header_bytes))
+216-
+217-
+218-def encode_action_bin(action_data: Mapping[str, Any], source_dataset: str) -> bytes:
+219-    """Return an ACT2 payload for *action_data* using the spec for *source_dataset*.
+220-
+221-    Validates that the provided field names match the registered spec exactly,
+222-    then concatenates the fixed-size header, frame-major body, and per-clip tail.
+223-    """
+224-    try:
+225:        spec_name = ACTION_BINARY_SPEC_BY_DATASET[source_dataset]
+226-        spec = ACTION_BINARY_SPECS[spec_name]
+227-    except KeyError as exc:
+228-        msg = f"No action-binary spec registered for source dataset {source_dataset!r}."
+229-        raise ValueError(msg) from exc
+230-
+231-    expected_names = {field.name for field in (*spec.per_frame_fields, *spec.per_clip_fields)}
+232-    if set(action_data) != expected_names:
+233-        msg = (
+234-            f"Action fields for {source_dataset!r} must be exactly {sorted(expected_names)}, got {sorted(action_data)}."
+235-        )
+236-        raise ValueError(msg)
+237-
+238-    # Build frame-major body.
+239-    columns: list[np.ndarray[Any, Any]] = []
+240-    num_frames: int | None = None
+241-    for field in spec.per_frame_fields:
+242-        array = np.asarray(action_data[field.name], dtype=_DTYPE)
+243-        if array.ndim != len(field.shape) + 1 or array.shape[1:] != field.shape:
+244-            msg = f"Action field {field.name!r} must have shape (frames, {field.shape}), got {array.shape}."
+245-            raise ValueError(msg)
+246-        if num_frames is None:
+247-            num_frames = array.shape[0]
+248-        elif array.shape[0] != num_frames:
+249-            msg = f"Action field {field.name!r} has {array.shape[0]} frames; expected {num_frames}."
+250-            raise ValueError(msg)
+251-        columns.append(array.reshape(array.shape[0], field.value_count))
+252-
+253-    if num_frames is None:
+254-        num_frames = 0
+255-    frame_data = np.concatenate(columns, axis=1) if columns else np.empty((0, 0), dtype=_DTYPE)
+256-
+257-    # Build per-clip tail.
+258-    per_clip_columns: list[np.ndarray[Any, Any]] = []
+259-    for field in spec.per_clip_fields:
+260-        array = np.asarray(action_data[field.name], dtype=_DTYPE)
+261-        if array.shape != field.shape:
+262-            msg = f"Per-clip field {field.name!r} must have shape {field.shape}, got {array.shape}."
+263-            raise ValueError(msg)
+264-        per_clip_columns.append(array.reshape(field.value_count))
+265-    per_clip_data = np.concatenate(per_clip_columns) if per_clip_columns else np.empty((0,), dtype=_DTYPE)
+266-
+267-    return (
+268-        _build_header(spec_name, spec, source_dataset, num_frames)
+269-        + np.ascontiguousarray(frame_data, dtype=_DTYPE).tobytes()
+270-        + np.ascontiguousarray(per_clip_data, dtype=_DTYPE).tobytes()
+271-    )
+272-
+273-
+274-def _require(header: Mapping[str, Any], key: str) -> Any:  # noqa: ANN401 - returns a raw JSON value
+275-    """Return ``header[key]`` or raise ``ValueError`` naming the missing key.
+276-
+277-    Every header field is read through this accessor so a corrupt artifact
+278-    surfaces as the documented ``ValueError`` (naming ACT2 and the field) rather
+279-    than as an opaque ``KeyError`` that a caller following the ``Raises: ValueError``
+280-    contract would not catch.
+281-    """
+282-    try:
+283-        return header[key]
+284-    except KeyError as exc:
+285-        msg = f"ACT2 header is missing required key {key!r}"
+286-        raise ValueError(msg) from exc
+287-
+288-
+289-def _as_int(value: Any, field_label: str) -> int:  # noqa: ANN401 - coerces a raw JSON value
+290-    """Coerce a header field to ``int`` or raise the module's ``ValueError``.
+291-
+292-    ``int(...)`` raises ``TypeError`` for a JSON ``null`` (or any non-numeric
+293-    value), which would escape the ``ValueError`` contract every malformed-artifact
+294-    path in this module honours. Re-raise it as ``ValueError`` naming ACT2 and the
+295-    field so a corrupt integer field is caught by the same handler as every other
+296-    malformed header.
+297-    """
+298-    try:
+299-        return int(value)
+300-    except (TypeError, ValueError) as exc:
+301-        msg = f"ACT2 header field {field_label!r} must be an integer, got {value!r}"
+302-        raise ValueError(msg) from exc
+303-
+304-
+305-def _shape_value_count(shape: Any, field_label: str) -> int:  # noqa: ANN401 - coerces a raw JSON value
+306-    """Return ``prod(shape)`` as ``int`` after validating every dimension.
+307-
+308-    ``prod(...)`` alone accepts a malformed shape that still multiplies to a
+309-    plausible width - a negative dimension flips the sign, a float dimension makes
+310-    it fractional - so the decoder would read the wrong byte count instead of
+311-    failing. Each member must be a real non-negative ``int``; ``bool`` is an
+312-    ``int`` subclass but not a valid dimension, so it is rejected too. A
+313-    non-iterable / non-numeric shape re-raises as the module's ``ValueError`` so a
+314-    malformed shape stays on the documented contract rather than escaping as an
+315-    opaque ``TypeError``.
+316-    """
+317-    try:
+318-        dims = list(shape)
+319-    except TypeError as exc:
+320-        msg = f"ACT2 header field {field_label!r} has an invalid shape {shape!r}"
+321-        raise ValueError(msg) from exc
+322-    for dim in dims:
+323-        if isinstance(dim, bool) or not isinstance(dim, int) or dim < 0:
+324-            msg = f"ACT2 header field {field_label!r} has an invalid shape {shape!r} (dimension {dim!r})"
+325-            raise ValueError(msg)
+326-    return int(prod(dims))
+327-
+328-
+329-def _dtype_from_header(header: Mapping[str, Any]) -> np.dtype[Any]:
+330-    """Resolve the header ``dtype`` string, mapping an unknown dtype to ``ValueError``."""
+331-    raw = _require(header, "dtype")
+332-    try:
+333-        return np.dtype(str(raw))
+334-    except TypeError as exc:
+335-        msg = f"ACT2 header has an unknown dtype {raw!r}"
+336-        raise ValueError(msg) from exc
+337-
+338-
+339-def _parse_header(data: bytes) -> dict[str, Any]:
+340-    """Parse and fully validate the 1024-byte ACT2 header from *data*.
+341-
+342-    Validates both the *framing* (magic, JSON length prefix, JSON syntax,
+343-    ``format_version``, overall length) and the *contents*: a JSON object with
+344-    every declared field present (via :func:`_require`), the ``dtype`` this
+345-    format version packs, and self-consistent offsets (per-clip tail after the
+
+==================================================
+ROBOT-ACTION-SPLIT CONFIG FIELDS
+==================================================
+cosmos_curator/next/recipes/robot_action_split/config.py:46:    source_dataset: str = Field(
+cosmos_curator/next/recipes/robot_action_split/config.py:48:        description="Registered dataset name; selects the ActionBinarySpec for .bin serialization.",
+cosmos_curator/next/recipes/robot_action_split/config.py:124:    action_format: ActionFormat = Field(
+cosmos_curator/next/recipes/robot_action_split/contracts.py:36:# clip_id/task_name/subtask_name/clip_uri/action_data_uri/source_dataset by
+cosmos_curator/next/recipes/robot_action_split/processing.py:35:from cosmos_curator.next.media.action_binary import encode_action_bin, get_action_binary_spec
+cosmos_curator/next/recipes/robot_action_split/processing.py:143:def _serialize_action_bin(action_data: dict[str, list[Any]], source_dataset: str) -> bytes:
+cosmos_curator/next/recipes/robot_action_split/processing.py:145:    return encode_action_bin(action_data, source_dataset)
+cosmos_curator/next/recipes/robot_action_split/processing.py:189:def _make_base_fields(item: SpanWorkItem, source_dataset: str) -> dict[str, Any]:
+cosmos_curator/next/recipes/robot_action_split/processing.py:196:        "source_dataset": source_dataset,
+cosmos_curator/next/recipes/robot_action_split/processing.py:240:    action_format = config.output.action_format
+cosmos_curator/next/recipes/robot_action_split/processing.py:243:    source_dataset = config.input.source_dataset
+cosmos_curator/next/recipes/robot_action_split/processing.py:250:                **_make_base_fields(item, source_dataset),
+cosmos_curator/next/recipes/robot_action_split/processing.py:276:    action_ext = ".bin" if action_format == "bin" else ".pickle"
+cosmos_curator/next/recipes/robot_action_split/processing.py:316:            base = _make_base_fields(item, source_dataset)
+cosmos_curator/next/recipes/robot_action_split/processing.py:318:            action_id = make_action_id(item.span_group_id, action_format, source_dataset)
+cosmos_curator/next/recipes/robot_action_split/processing.py:371:                    if action_format == "bin":
+cosmos_curator/next/recipes/robot_action_split/processing.py:373:                            spec = get_action_binary_spec(source_dataset)
+cosmos_curator/next/recipes/robot_action_split/processing.py:381:                    _serialize_action_bin(action_data, source_dataset)
+cosmos_curator/next/recipes/robot_action_split/processing.py:382:                    if action_format == "bin"
+cosmos_curator/next/recipes/robot_action_split/pipeline.py:35:      source_dataset: my_dataset
+cosmos_curator/next/recipes/robot_action_split/pipeline.py:219:    logger.info(f"Loaded config: kind={resolved.kind} source_dataset={resolved.input.source_dataset}")
+
+==================================================
+NATIVE LEROBOT EXAMPLE
+==================================================
+schema_version: 1
+kind: robot-action-split
+input:
+  uris:
+    # S3 or local path to the dataset root (dir containing data/, meta/, videos/).
+    # Inside the container /config/ maps to the configured workspace_path on the cluster.
+    - s3://your-bucket/path/to/lerobot_dataset/
+  # source_dataset must be registered in cosmos_curator/next/media/action_binary.py.
+  # Keys are the exact GCS/S3 folder names of each dataset; they map to the
+  # ActionBinarySpec that defines the action field layout for .bin encoding.
+  # If your dataset is not listed, add "<your-folder-name>": "<spec>" to
+  # ACTION_BINARY_SPEC_BY_DATASET before running.
+  source_dataset: feb_08_500hr_lerobot_no_bframes
+  # Caps the number of source chunk MP4s discovered, NOT the number of output
+  # clips — each chunk file can contain many spans (subtask segments). On one
+  # production mecka dataset, limit: 1 alone produced 805 clips, so a small
+  # limit here can still yield a much larger clip count than expected.
+  # Remove entirely for a full run.
+  limit: 10
+split:
+  min_duration_s: 4.0
+  max_duration_s: 20.0
+  skip_labels:
+    - no action
+    - no actions
+  skip_label_prefixes:
+    - hold
+    - adjust
+  skip_label_substrings:
+    - idle
+  max_keep_per_description: 3
+  dedup_prefer_min_s: 5.0
+output:
+  media_root: s3://your-bucket/output/lerobot-clips/
+  lance_uri: s3://your-bucket/output/lerobot-clips/lance/clips.lance
+  action_format: bin
+  video_bitrate: 2M
+execution:
+  discovery_workers: 4
+  max_segments_per_batch: 50
+  cut_attempts: 3
+  storage_profile: default
+
+==================================================
+VITRA EXAMPLE
+==================================================
+schema_version: 1
+kind: robot-action-split
+input:
+  uris:
+    - /config/videos/vitra_epic_lerobot/
+  source_dataset: vitra_epic
+split:
+  # VITRA episodes are sub-second single hand-actions: 0.58-2.2 s, median 0.86 s.
+  # The 4-20 s mecka defaults would reject every one of them.
+  min_duration_s: 0.4
+  max_duration_s: 3.0
+  max_keep_per_description: 3
+output:
+  media_root: /config/output/vitra_epic/
+  lance_uri: /config/output/vitra_epic/lance/clips.lance
+  action_format: bin
+  video_bitrate: 2M
+execution:
+  discovery_workers: 2
+  max_segments_per_batch: 50
+  cut_attempts: 3
+  storage_profile: default
+
+==================================================
+LEROBOT VERSION / DEPENDENCY REFERENCES
+==================================================
+tools/port_vitra_to_lerobot.py:17:r"""Port VITRA-1M episode annotations into a LeRobot v3.0 dataset.
+tools/port_vitra_to_lerobot.py:21:tool reads those episodes plus their source videos and writes a LeRobot v3.0
+tools/port_vitra_to_lerobot.py:40:        --output-root   ~/cosmos_curator_local_workspace/videos/vitra_epic_lerobot \
+tools/port_vitra_to_lerobot.py:287:    # Deferred: lerobot is a porting-time dependency, absent from the runtime envs.
+tools/port_vitra_to_lerobot.py:347:            "lerobot is not installed. It is a porting-time dependency only, not a pipeline "
+tools/port_vitra_to_lerobot.py:390:    """Port VITRA episodes into a LeRobot v3.0 dataset."""

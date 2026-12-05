@@ -1,0 +1,125 @@
+{
+  "c7_plus_executed": false,
+  "dataset_version": 2,
+  "errors": [],
+  "execution_mode": "ray_data",
+  "lance_uri": "/home/vis60/cosmos_curator_local_workspace/c4/output/lerobot-clips/lance/clips.lance",
+  "metrics": {
+    "completeness_percentage": 100.0,
+    "duplicate_clip_id_count": 0,
+    "empty_string_counts": {},
+    "frame_count_statistics": {
+      "max": 166,
+      "mean": 166.0,
+      "min": 166
+    },
+    "input_records": 3,
+    "invalid_uri_count": 0,
+    "missing_field_counts": {},
+    "nominal_duration_statistics": {
+      "max": 11.066666666666666,
+      "mean": 11.066666666666668,
+      "min": 11.066666666666666
+    },
+    "null_field_counts": {},
+    "processed_records": 3,
+    "provenance_mismatch_count": 0,
+    "reconciliation_delta": 0,
+    "source_dataset_distribution": {
+      "droid_lerobot": 3
+    },
+    "status_counts": {
+      "FAIL": 0,
+      "PASS": 3,
+      "QUARANTINED": 0,
+      "SKIPPED": 0,
+      "WARN": 0
+    },
+    "task_distribution": {
+      "Put the marker in the pot": 3
+    },
+    "terminal_status_records": 3,
+    "threshold_definitions": {
+      "max_duration_s": {
+        "classification": "DEFERRED",
+        "value": null
+      },
+      "min_duration_s": {
+        "classification": "DEFERRED",
+        "value": null
+      }
+    },
+    "unique_action_uris": [
+      "file:///config/c4/output/lerobot-clips/action/7adde14302c416508e534879edb4f5b8d0d8f9a06a2ef4f6fe576f5d512f0988.bin"
+    ],
+    "unique_clip_ids": [
+      "13c4545bf71bb611531893cb4e5535f33f98f535be176173c4e6c241d3054b0b",
+      "6c9797c6b1409a9cc7cc66b96a5acf405af10c886f1d2f20f8a2de01d02da893",
+      "a90bf02b7b362f521ce2d92658dce68aad408ccad90904e92540f0cf1652bcb5"
+    ],
+    "unique_source_episodes": [
+      "droid_lerobot:droid_lerobot:0"
+    ],
+    "unique_span_groups": [
+      "496b71a0a37fd81d995ce5ad99c04407bfec7298794bceecd1ca40e0e5933857"
+    ],
+    "unique_views": [
+      "observation.images.exterior_image_1_left",
+      "observation.images.exterior_image_2_left",
+      "observation.images.wrist_image_left"
+    ],
+    "view_distribution": {
+      "observation.images.exterior_image_1_left": 1,
+      "observation.images.exterior_image_2_left": 1,
+      "observation.images.wrist_image_left": 1
+    }
+  },
+  "milestone": "C6",
+  "ray_version": "2.59.0",
+  "read_only": true,
+  "schema": {
+    "fields": "record_schema_version: int32 not null\nmedia_contract_version: int32 not null\nclip_id: string not null\nspan_group_id: string not null\nview_name: string not null\nsource_id: string not null\nsource_dataset: string not null\nepisode_id: string not null\nepisode_index: int32 not null\nsubtask_index: int32 not null\nsubtask_name: string not null\ntask_index: int32 not null\ntask_name: string not null\ntask_description: large_string\nframe_start: int32 not null\nframe_end: int32 not null\nstart_ns: int64 not null\nend_ns: int64 not null\nnative_fps: double not null\nepisode_from_timestamp: double not null\nclip_uri: large_string not null\naction_data_uri: large_string not null\ncamera_motion_annotation: large_string",
+    "projected_fields": [
+      "record_schema_version",
+      "media_contract_version",
+      "clip_id",
+      "span_group_id",
+      "view_name",
+      "source_id",
+      "source_dataset",
+      "episode_id",
+      "episode_index",
+      "subtask_index",
+      "subtask_name",
+      "task_index",
+      "task_name",
+      "task_description",
+      "frame_start",
+      "frame_end",
+      "start_ns",
+      "end_ns",
+      "native_fps",
+      "episode_from_timestamp",
+      "clip_uri",
+      "action_data_uri",
+      "camera_motion_annotation"
+    ]
+  },
+  "status": "PASS",
+  "tests": [
+    {
+      "detail": "Lance metadata was read read-only.",
+      "id": "C6-T01",
+      "result": "PASS"
+    },
+    {
+      "detail": "Input records reconcile to terminal quality results.",
+      "id": "C6-T02",
+      "result": "PASS"
+    }
+  ],
+  "warnings": [
+    "C6 validates metadata/reference quality; it does not decode MP4 or ACT2 payloads.",
+    "native_fps is nominal; measured synchronization precision is not claimed."
+  ]
+}

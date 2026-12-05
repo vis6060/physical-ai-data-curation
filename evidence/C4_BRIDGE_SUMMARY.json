@@ -1,0 +1,119 @@
+{
+  "status": "EXPORT_PASS_PENDING_CURATOR",
+  "source_dataset": "DROID-100",
+  "source_split": "train",
+  "source_dataset_directory": "/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0",
+  "output_directory": "/home/vis60/physical-ai-data-curation-runtime/c4/lerobot/droid_lerobot",
+  "selected_episode_count": 3,
+  "selected_episode_indexes": [
+    0,
+    49,
+    99
+  ],
+  "selected_episode_ids": [
+    "droid100:episode:77cd9a8eec84c9f18e0afc6a48968a96fd803baeba80aa77017967568376cfea",
+    "droid100:episode:ed77f4abfc372d2f3a28e699468281b692c41e8ba2b1c58059c6857ea53ebc19",
+    "droid100:episode:59a708d865e9076961062711d84cf69e08866380f99b639c90aec88244c0f4dc"
+  ],
+  "source_episode_references": [
+    "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+    "/nfs/kun2/datasets/r2d2/r2d2-data-full/RAD/failure/2023-11-26/Sun_Nov_26_15:54:41_2023/trajectory.h5",
+    "/nfs/kun2/datasets/r2d2/r2d2-data-full/TRI/success/2024-01-17/Wed_Jan_17_15:57:20_2024/trajectory.h5"
+  ],
+  "steps_per_episode": [
+    166,
+    162,
+    511
+  ],
+  "selected_data_frame_count": 839,
+  "data_frame_count_basis": "sum of selected episode step counts; metadata rows are excluded",
+  "image_views": [
+    "exterior_image_1_left",
+    "exterior_image_2_left",
+    "wrist_image_left"
+  ],
+  "camera_feature_dtype": "video",
+  "camera_feature_shape": [
+    180,
+    320,
+    3
+  ],
+  "camera_feature_names": [
+    "height",
+    "width",
+    "channels"
+  ],
+  "use_videos": true,
+  "lerobot_writer_fps": 15,
+  "fps": 15.0,
+  "timing_provenance": {
+    "source": "DROID published nominal acquisition rate",
+    "rate_hz": 15.0,
+    "timing_type": "derived_nominal",
+    "measured_timestamp": false,
+    "frame_index": "LeRobot-managed episode-local frame index",
+    "timestamp": "LeRobot-managed frame_index / fps; not measured DROID time"
+  },
+  "task_language_mapping": "language_instruction* and task",
+  "action_mapping": "steps.action -> action (float64 -> float32)",
+  "state_mapping": "observation.state.<field> (richer preserved fields)",
+  "curator_source_dataset": "droid_lerobot",
+  "curator_action_contract": {
+    "action": {
+      "source": "steps.action",
+      "source_shape": [
+        7
+      ],
+      "output_shape": [
+        7
+      ],
+      "source_dtype": "float64",
+      "output_dtype": "float32"
+    },
+    "state": {
+      "source": [
+        "observation.cartesian_position",
+        "observation.gripper_position"
+      ],
+      "source_shapes": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "output_feature": "observation.state",
+      "output_shape": [
+        7
+      ],
+      "output_dtype": "float32",
+      "ordering": [
+        "x",
+        "y",
+        "z",
+        "rotation_0",
+        "rotation_1",
+        "rotation_2",
+        "gripper"
+      ]
+    },
+    "timing": {
+      "source": "DROID published nominal acquisition rate",
+      "rate_hz": 15.0,
+      "timing_type": "derived_nominal",
+      "measured_timestamp": false,
+      "frame_index": "LeRobot-managed episode-local frame index",
+      "timestamp": "LeRobot-managed frame_index / fps; not measured DROID time"
+    }
+  },
+  "source_action_dtype": "float64",
+  "source_state_dtype": "float64",
+  "lerobot_action_dtype": "float32",
+  "lerobot_state_dtype": "float32",
+  "curator_act2_dtype": "float32",
+  "generated_media_file_count": 3,
+  "lerobot_version": "0.7.0",
+  "errors": [],
+  "full_image_payloads_in_evidence": false
+}

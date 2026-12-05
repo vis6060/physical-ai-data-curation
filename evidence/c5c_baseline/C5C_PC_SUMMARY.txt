@@ -1,0 +1,10 @@
+C5C_STATUS=PASS
+LANCE_URI=/home/vis60/cosmos_curator_local_workspace/c4/output/lerobot-clips/lance/clips.lance
+DATASET_VERSION=2
+REPEAT_COUNT_REQUESTED=3
+REPEAT_COUNT_COMPLETED=3
+DETERMINISTIC_REPEATS=True
+SOURCE_MUTATION=False
+ERRORS=0
+READ_ONLY=true
+C6_PLUS_EXECUTED=false

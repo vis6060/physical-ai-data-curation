@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "dataset_dir": "/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0",
+  "dataset_name": "DROID-100",
+  "dataset_version": "1.0.0",
+  "split": "train",
+  "expected_episodes": 100,
+  "episodes_decoded": 100,
+  "total_steps": 32212,
+  "min_steps_per_episode": 13,
+  "max_steps_per_episode": 1627,
+  "unique_episode_ids": 100,
+  "boundary_validation": "PASS",
+  "nonfinite_numeric_values": 0,
+  "errors": [],
+  "restrictions": {
+    "gpu_used": "NO",
+    "ray_started": "NO",
+    "cosmos_curator_executed": "NO",
+    "lance_dataset_written": "NO",
+    "c4_executed": "NO"
+  }
+}

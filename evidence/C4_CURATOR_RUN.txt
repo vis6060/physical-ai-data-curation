@@ -1,0 +1,38 @@
+2026-12-04 21:54:07.776 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:219 - Loaded config: kind=robot-action-split source_dataset=droid_lerobot
+2026-12-04 21:54:07.777 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:224 - Discovering spans...
+2026-12-04 21:54:07.777 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:_list_one:996 - Listing shard dirs under '/config/c4/droid_lerobot' (profile='default')
+2026-12-04 21:54:07.777 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:_list_one:998 - Found 1 shard dir(s) under '/config/c4/droid_lerobot'
+2026-12-04 21:54:08.599 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1037 - Prepped 1/1 shard(s)
+2026-12-04 21:54:08.789 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1058 - Building segments for 1 data file(s)
+2026-12-04 21:54:09.552 | WARNING  | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1080 - /config/c4/droid_lerobot/data/chunk-000/file-000.parquet: dropped 2 span(s) carrying no label in meta/; unresolved task_index=[1], subtask_index=[]
+2026-12-04 21:54:09.552 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1084 - Built segments for 1/1 data file(s), 3 span(s) so far
+2026-12-04 21:54:09.770 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1099 - Filtering and deduping 3 span(s)
+2026-12-04 21:54:09.771 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1104 - 3 span(s) remain after filtering and dedup
+2026-12-04 21:54:09.771 | INFO     | cosmos_curator.next.recipes.robot_action_split.discovery:discover_spans:1118 - Discovery produced 3 chunk span batch(es)
+2026-12-04 21:54:09.771 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:227 - Discovery complete: 3 batch(es), 3 span(s)
+2026-12-04 21:54:09.948 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:241 - Reconciled 0 complete, 0 partial, and 3 unknown batch(es) from 0 committed clip row(s)
+2026-12-04 21:54:09.948 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:248 - Cutting clips...
+2026-12-04 21:54:11,053	WARNING authentication_token_setup.py:85 -- Token authentication is enabled for this Ray cluster. Set RAY_AUTH_MODE=disabled to opt out. For more information, see https://docs.ray.io/en/latest/ray-security/token-auth.html
+2026-12-04 21:54:11,053	INFO authentication_token_setup.py:50 -- Generated new authentication token and saved to /home/vis60/.ray/auth_token
+2026-12-04 21:54:15,075	INFO worker.py:2024 -- Started a local Ray instance. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+2026-12-04 21:54:16.010 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:_iter_ray_data:128 - Ray initialised: {'CPU': 32.0, 'node:__internal_head__': 1.0, 'object_store_memory': 12240656793.0, 'node:172.17.0.2': 1.0, 'memory': 19347273319.0, 'GPU': 1.0, 'accelerator_type:GeForce-RTX-4090': 1.0}
+2026-12-04 21:54:16,201	WARNING arrow.py:346 -- Failed to convert column 'batch' into pyarrow array (ArrowConversionError); falling back to serialize as pickled python objects. To see the full error, set logging level to DEBUG.
+2026-12-04 21:54:16,396	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_035946ockeMshuzK7fRWf7_0. Full logs are in /tmp/ray/session_2026-12-04_21-54-11_053915_59/logs/ray-data
+2026-12-04 21:54:16,396	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_035946ockeMshuzK7fRWf7_0: InputDataBuffer[Input] -> TaskPoolMapOperator[FlatMap(_udf)]
+2026-12-04 21:54:16,400	INFO __init__.py:56 -- Progress will be logged because stdout is a non-interactive terminal.
+2026-12-04 21:54:16,454	INFO logging_progress.py:174 -- ======= Running Dataset: dataset_035946ockeMshuzK7fRWf7_0 =======
+2026-12-04 21:54:16,454	INFO logging_progress.py:225 -- Total Progress: 0/?
+2026-12-04 21:54:16,454	INFO logging_progress.py:227 -- Active & requested resources: 0/0 CPU, 0.0B/0.0B object store
+2026-12-04 21:54:16,454	INFO logging_progress.py:181 -- 
+2026-12-04 21:54:16,454	INFO logging_progress.py:231 -- FlatMap(_udf): 0/1
+2026-12-04 21:54:16,454	INFO logging_progress.py:233 --   Tasks: 1 [backpressured:tasks(ResourceBudget)]; Actors: 0; Queued blocks: 2 (0.0B); Resources: 4.0 CPU, 0.0B object store
+2026-12-04 21:54:16,454	INFO logging_progress.py:192 -- =================================================================
+2026-12-04 21:54:18,625	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_035946ockeMshuzK7fRWf7_0 execution finished in 2.23 seconds
+2026-12-04 21:54:18.647 | INFO     | cosmos_curator.next.utils.lance_fragment_recovery:write_row_fragment:185 - Staged Lance fragment with 3 row(s) for /config/c4/output/lerobot-clips/lance/clips.lance: data_files=('00010100000000000110000142ad414956a94e1365fc0b989c.lance',)
+2026-12-04 21:54:18.654 | INFO     | cosmos_curator.next.utils.lance_fragment_recovery:append_row_fragment:252 - Committing staged Lance fragment with 3 row(s) to /config/c4/output/lerobot-clips/lance/clips.lance from version 1 (attempt 1/3): data_files=('00010100000000000110000142ad414956a94e1365fc0b989c.lance',)
+2026-12-04 21:54:18.660 | INFO     | cosmos_curator.next.utils.lance_fragment_recovery:append_row_fragment:309 - Committed staged Lance fragment with 3 row(s) to /config/c4/output/lerobot-clips/lance/clips.lance at version 2: data_files=('00010100000000000110000142ad414956a94e1365fc0b989c.lance',)
+2026-12-04 21:54:18.660 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:265 - Done: 3 clip(s) written, 0 failed
+2026-12-04 21:54:18.660 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:269 - Lance dataset version after run: 2
+2026-12-04 21:54:18.665 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:288 - Error report written to /config/c4/output/lerobot-clips/errors.json
+2026-12-04 21:54:18.665 | INFO     | cosmos_curator.next.recipes.robot_action_split.pipeline:run:312 - Summary written to /config/c4/output/lerobot-clips/run_summary.json
+robot-action-split: 3 clip(s) succeeded, 0 failed

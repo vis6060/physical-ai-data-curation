@@ -1,0 +1,26 @@
+{
+  "milestone": "C1",
+  "evidence_source": "evidence/C1_PC_EVIDENCE.txt",
+  "repository": "https://github.com/NVIDIA/cosmos-curator.git",
+  "target_release": "v2.9.0",
+  "checkout_status": "PASS",
+  "checkout_path": "/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator",
+  "checkout_created": true,
+  "tag": "v2.9.0",
+  "upstream_commit": "84f54d844bfc6fdf839848f6644f3fc893f52209",
+  "submodules_initialized": true,
+  "submodules": [
+    {
+      "path": "cosmos-xenna",
+      "commit": "f6a9df3506d034afb0b2cba739907844ffc3ee9f",
+      "version": "v0.5.8-5-gf6a9df3"
+    }
+  ],
+  "upstream_worktree_clean": true,
+  "manifest_hashes": {
+    "pixi.toml_sha256": "8b32e0aedc01b9947323ef02d1480a5b437cd87b7771d6c02f8bb9bc275a0cbf",
+    "pixi.lock_sha256": "97a9c5cc0272d74db124a626a5a8d52f8cd381aac6abfcf18bbc21be225bbd04",
+    "pyproject.toml_sha256": "e186a6e2cfbe306d8a9a9a782864e062d6521fa9f2e9bf3a5cfd5b5875926318"
+  },
+  "python_requirement": ">=3.13,<3.14"
+}

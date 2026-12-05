@@ -1,0 +1,167 @@
+{
+  "milestone": "C2",
+  "status": "COMPLETE / PASS",
+  "validator": "standard-library-only-persisted-evidence",
+  "evidence_sources": [
+    "evidence/C2_PC_EVIDENCE.txt",
+    "evidence/C2_DROID100_SHA256.txt",
+    "evidence/C2_METADATA_INSPECTION.txt"
+  ],
+  "tests": [
+    {
+      "id": "C2-T29",
+      "status": "PASS",
+      "details": "C2 evidence and closeout inputs are persisted; validation report will be written. C2 inventory JSON parses with the standard library."
+    },
+    {
+      "id": "C2-T01",
+      "status": "PASS",
+      "details": "C1 COMPLETE / PASS is confirmed."
+    },
+    {
+      "id": "C2-T02",
+      "status": "PASS",
+      "details": "Official DROID-100 bucket source is recorded."
+    },
+    {
+      "id": "C2-T03",
+      "status": "PASS",
+      "details": "Local runtime path is outside OneDrive/Git."
+    },
+    {
+      "id": "C2-T04",
+      "status": "PASS",
+      "details": "Recorded local dataset size is approximately 2.1G / 2,192,615,094 bytes."
+    },
+    {
+      "id": "C2-T05",
+      "status": "PASS",
+      "details": "33 total files are recorded."
+    },
+    {
+      "id": "C2-T06",
+      "status": "PASS",
+      "details": "31 TFRecord shards are recorded."
+    },
+    {
+      "id": "C2-T07",
+      "status": "PASS",
+      "details": "dataset_info.json is recorded as present."
+    },
+    {
+      "id": "C2-T08",
+      "status": "PASS",
+      "details": "features.json is recorded as present."
+    },
+    {
+      "id": "C2-T09",
+      "status": "PASS",
+      "details": "Internal metadata dataset name r2d2_faceblur is recorded."
+    },
+    {
+      "id": "C2-T10",
+      "status": "PASS",
+      "details": "Metadata version 1.0.0 is recorded."
+    },
+    {
+      "id": "C2-T11",
+      "status": "PASS",
+      "details": "Train split is recorded."
+    },
+    {
+      "id": "C2-T12",
+      "status": "PASS",
+      "details": "Train split numBytes 2192594069 is recorded."
+    },
+    {
+      "id": "C2-T13",
+      "status": "PASS",
+      "details": "31 shardLengths are recorded."
+    },
+    {
+      "id": "C2-T14",
+      "status": "PASS",
+      "details": "shardLengths sum to 100 examples."
+    },
+    {
+      "id": "C2-T15",
+      "status": "PASS",
+      "details": "SHA-256 manifest contains both metadata files and all 31 shard paths (33 unique entries)."
+    },
+    {
+      "id": "C2-T16",
+      "status": "PASS",
+      "details": "Verified features.json structure is reconciled into DROID_DATA_CONTRACT.md."
+    },
+    {
+      "id": "C2-T17",
+      "status": "PASS",
+      "details": "Unverified payload/runtime semantics remain explicitly marked."
+    },
+    {
+      "id": "C2-T18",
+      "status": "PASS",
+      "details": "Full DROID dataset was not downloaded."
+    },
+    {
+      "id": "C2-T19",
+      "status": "PASS",
+      "details": "No alternate dataset was downloaded."
+    },
+    {
+      "id": "C2-T20",
+      "status": "PASS",
+      "details": "No model weights were downloaded."
+    },
+    {
+      "id": "C2-T21",
+      "status": "PASS",
+      "details": "No Cosmos Curator pipeline was executed."
+    },
+    {
+      "id": "C2-T22",
+      "status": "PASS",
+      "details": "Ray was not started."
+    },
+    {
+      "id": "C2-T23",
+      "status": "PASS",
+      "details": "No GPU workload was executed."
+    },
+    {
+      "id": "C2-T24",
+      "status": "PASS",
+      "details": "No Lance dataset was written."
+    },
+    {
+      "id": "C2-T25",
+      "status": "PASS",
+      "details": "The DROID adapter was not implemented."
+    },
+    {
+      "id": "C2-T26",
+      "status": "PASS",
+      "details": "C3-C13 remain NOT_STARTED; no C3 artifacts are permitted. No C3 artifacts found."
+    },
+    {
+      "id": "C2-T28",
+      "status": "PASS",
+      "details": "No Git commit or push occurred."
+    },
+    {
+      "id": "C2-T27",
+      "status": "PASS",
+      "details": "Parent Git HEAD remains 21a832f4ccc856789beb201cc9bb688a4a9fcc11."
+    }
+  ],
+  "summary": {
+    "passed": 29,
+    "failed": 0,
+    "unverified": 0
+  },
+  "failure_ids": [],
+  "unverified_ids": [],
+  "dataset_payload_read_by_codex": false,
+  "dataset_hashes_recomputed_by_codex": false,
+  "next_milestone": "C3 - DROID/RLDS adapter"
+}

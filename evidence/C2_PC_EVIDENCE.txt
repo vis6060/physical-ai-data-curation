@@ -1,0 +1,477 @@
+==================================================
+C2 — DROID-100 ACQUISITION / INSPECTION
+==================================================
+2026-12-03T15:10:57-05:00
+
+=== DATASET PATH ===
+/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100
+
+=== SIZE ===
+2.1G	/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100
+2192615094	/home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100
+
+=== FILE COUNTS ===
+TOTAL_FILES=33
+TFRECORD_FILES=31
+
+=== FILE INVENTORY ===
+100973263 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00022-of-00031
+104176382 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00002-of-00031
+113599658 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00027-of-00031
+12745632 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00006-of-00031
+131132714 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00008-of-00031
+134703547 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00016-of-00031
+14490316 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00019-of-00031
+173915084 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00026-of-00031
+176860291 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00030-of-00031
+184352180 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00013-of-00031
+18665 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/features.json
+20013917 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00029-of-00031
+25002446 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00024-of-00031
+27059787 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00017-of-00031
+27488816 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00000-of-00031
+28932473 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00005-of-00031
+29432148 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00028-of-00031
+30130184 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00010-of-00031
+31864169 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00014-of-00031
+41133699 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00007-of-00031
+46506562 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00021-of-00031
+49407960 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00003-of-00031
+53215423 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00001-of-00031
+57059559 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00004-of-00031
+64716351 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00012-of-00031
+64826210 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00011-of-00031
+69822437 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00020-of-00031
+760 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/dataset_info.json
+80456132 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00023-of-00031
+91800923 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00025-of-00031
+9541347 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00009-of-00031
+97615525 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00018-of-00031
+99620534 /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00015-of-00031
+
+=== SHA256 MANIFEST ===
+SHA256_FILE_COUNT=33
+
+=== METADATA INSPECTION ===
+==================================================
+DATASET_INFO.JSON
+==================================================
+PATH: /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/dataset_info.json
+
+TOP_LEVEL_KEYS:
+ - fileFormat
+ - moduleName
+ - name
+ - releaseNotes
+ - splits
+ - version
+
+DATASET_NAME: r2d2_faceblur
+DESCRIPTION: None
+VERSION: 1.0.0
+DOWNLOAD_SIZE: None
+DATASET_SIZE: None
+
+SPLITS:
+{"filepathTemplate": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}", "name": "train", "numBytes": "2192594069", "shardLengths": ["2", "5", "4", "2", "3", "2", "1", "4", "3", "1", "1", "3", "4", "7", "2", "6", "3", "2", "5", "2", "2", "3", "5", "6", "2", "2", "4", "5", "3", "2", "4"]}
+
+FULL_DATASET_INFO:
+{
+  "fileFormat": "tfrecord",
+  "moduleName": "__main__",
+  "name": "r2d2_faceblur",
+  "releaseNotes": {
+    "1.0.0": "Initial release."
+  },
+  "splits": [
+    {
+      "filepathTemplate": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}",
+      "name": "train",
+      "numBytes": "2192594069",
+      "shardLengths": [
+        "2",
+        "5",
+        "4",
+        "2",
+        "3",
+        "2",
+        "1",
+        "4",
+        "3",
+        "1",
+        "1",
+        "3",
+        "4",
+        "7",
+        "2",
+        "6",
+        "3",
+        "2",
+        "5",
+        "2",
+        "2",
+        "3",
+        "5",
+        "6",
+        "2",
+        "2",
+        "4",
+        "5",
+        "3",
+        "2",
+        "4"
+      ]
+    }
+  ],
+  "version": "1.0.0"
+}
+
+==================================================
+FEATURES.JSON
+==================================================
+PATH: /home/vis60/physical-ai-data-curation-runtime/c2/data/droid_100/1.0.0/features.json
+
+TOP_LEVEL_KEYS:
+ - featuresDict
+ - pythonClassName
+
+FULL_FEATURES:
+{
+  "featuresDict": {
+    "features": {
+      "episode_metadata": {
+        "featuresDict": {
+          "features": {
+            "file_path": {
+              "description": "Path to the original data file.",
+              "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+              "tensor": {
+                "dtype": "string",
+                "encoding": "none",
+                "shape": {}
+              }
+            },
+            "recording_folderpath": {
+              "description": "Path to the folder of recordings.",
+              "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+              "tensor": {
+                "dtype": "string",
+                "encoding": "none",
+                "shape": {}
+              }
+            }
+          }
+        },
+        "pythonClassName": "tensorflow_datasets.core.features.features_dict.FeaturesDict"
+      },
+      "steps": {
+        "pythonClassName": "tensorflow_datasets.core.features.dataset_feature.Dataset",
+        "sequence": {
+          "feature": {
+            "featuresDict": {
+              "features": {
+                "action": {
+                  "description": "Robot action, consists of [6x joint velocities, 1x gripper position].",
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "float64",
+                    "encoding": "none",
+                    "shape": {
+                      "dimensions": [
+                        "7"
+                      ]
+                    }
+                  }
+                },
+                "action_dict": {
+                  "featuresDict": {
+                    "features": {
+                      "cartesian_position": {
+                        "description": "Commanded Cartesian position",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "6"
+                            ]
+                          }
+                        }
+                      },
+                      "cartesian_velocity": {
+                        "description": "Commanded Cartesian velocity",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "6"
+                            ]
+                          }
+                        }
+                      },
+                      "gripper_position": {
+                        "description": "Commanded gripper position",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "1"
+                            ]
+                          }
+                        }
+                      },
+                      "gripper_velocity": {
+                        "description": "Commanded gripper velocity",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "1"
+                            ]
+                          }
+                        }
+                      },
+                      "joint_position": {
+                        "description": "Commanded joint position",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "7"
+                            ]
+                          }
+                        }
+                      },
+                      "joint_velocity": {
+                        "description": "Commanded joint velocity",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "7"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "pythonClassName": "tensorflow_datasets.core.features.features_dict.FeaturesDict"
+                },
+                "discount": {
+                  "description": "Discount if provided, default to 1.",
+                  "pythonClassName": "tensorflow_datasets.core.features.scalar.Scalar",
+                  "tensor": {
+                    "dtype": "float32",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "is_first": {
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "bool",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "is_last": {
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "bool",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "is_terminal": {
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "bool",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "language_instruction": {
+                  "description": "Language Instruction.",
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "string",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "language_instruction_2": {
+                  "description": "Language Instruction 2.",
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "string",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "language_instruction_3": {
+                  "description": "Language Instruction 3.",
+                  "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                  "tensor": {
+                    "dtype": "string",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                },
+                "observation": {
+                  "featuresDict": {
+                    "features": {
+                      "cartesian_position": {
+                        "description": "Robot Cartesian state",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "6"
+                            ]
+                          }
+                        }
+                      },
+                      "exterior_image_1_left": {
+                        "description": "Exterior camera 1 left viewpoint",
+                        "image": {
+                          "dtype": "uint8",
+                          "encodingFormat": "jpeg",
+                          "shape": {
+                            "dimensions": [
+                              "180",
+                              "320",
+                              "3"
+                            ]
+                          }
+                        },
+                        "pythonClassName": "tensorflow_datasets.core.features.image_feature.Image"
+                      },
+                      "exterior_image_2_left": {
+                        "description": "Exterior camera 2 left viewpoint",
+                        "image": {
+                          "dtype": "uint8",
+                          "encodingFormat": "jpeg",
+                          "shape": {
+                            "dimensions": [
+                              "180",
+                              "320",
+                              "3"
+                            ]
+                          }
+                        },
+                        "pythonClassName": "tensorflow_datasets.core.features.image_feature.Image"
+                      },
+                      "gripper_position": {
+                        "description": "Gripper position statae",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "1"
+                            ]
+                          }
+                        }
+                      },
+                      "joint_position": {
+                        "description": "Joint position state",
+                        "pythonClassName": "tensorflow_datasets.core.features.tensor_feature.Tensor",
+                        "tensor": {
+                          "dtype": "float64",
+                          "encoding": "none",
+                          "shape": {
+                            "dimensions": [
+                              "7"
+                            ]
+                          }
+                        }
+                      },
+                      "wrist_image_left": {
+                        "description": "Wrist camera RGB left viewpoint",
+                        "image": {
+                          "dtype": "uint8",
+                          "encodingFormat": "jpeg",
+                          "shape": {
+                            "dimensions": [
+                              "180",
+                              "320",
+                              "3"
+                            ]
+                          }
+                        },
+                        "pythonClassName": "tensorflow_datasets.core.features.image_feature.Image"
+                      }
+                    }
+                  },
+                  "pythonClassName": "tensorflow_datasets.core.features.features_dict.FeaturesDict"
+                },
+                "reward": {
+                  "description": "Reward if provided, 1 on final step for demos.",
+                  "pythonClassName": "tensorflow_datasets.core.features.scalar.Scalar",
+                  "tensor": {
+                    "dtype": "float32",
+                    "encoding": "none",
+                    "shape": {}
+                  }
+                }
+              }
+            },
+            "pythonClassName": "tensorflow_datasets.core.features.features_dict.FeaturesDict"
+          },
+          "length": "-1"
+        }
+      }
+    }
+  },
+  "pythonClassName": "tensorflow_datasets.core.features.features_dict.FeaturesDict"
+}
+
+=== PROJECT STATE ===
+21a832f4ccc856789beb201cc9bb688a4a9fcc11
+main
+ M README.md
+ M isaac/create_healthcare_or_scene.py
+ M outputs/benchmark_summary.json
+ M outputs/cuda_environment.json
+ M outputs/edge_audit_log.json
+ M outputs/gpu_benchmark.json
+ M outputs/holoscan_audit_log.json
+ M outputs/synthetic_data_metadata.json
+ M outputs/training_metrics.json
+ M src/check_cuda_environment.py
+ M src/create_healthcare_or_scene.py
+ M src/holoscan_pipeline.py
+ M src/render_usd_preview.py
+ M src/summarize_benchmarks.py
+?? physical-ai-data-curation/
+
+=== C2 RESTRICTIONS ===
+DROID_100_DOWNLOADED=YES
+FULL_DROID_DOWNLOADED=NO
+OTHER_DATASET_DOWNLOADED=NO
+MODEL_WEIGHTS_DOWNLOADED=NO
+COSMOS_CURATOR_PIPELINE_EXECUTED=NO
+RAY_STARTED=NO
+GPU_WORKLOAD_EXECUTED=NO
+LANCE_DATASET_WRITTEN=NO
+DROID_ADAPTER_IMPLEMENTED=NO
+C3_EXECUTED=NO
+C4_C13_EXECUTED=NO
+GIT_COMMIT_CREATED=NO
+GIT_PUSH_PERFORMED=NO
+
+C2_PC_INSPECTION_COMPLETE=YES

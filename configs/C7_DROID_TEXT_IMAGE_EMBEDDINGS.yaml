@@ -1,0 +1,7 @@
+schema_version: 1
+kind: embeddings
+clips_lance_uri: /config/c7/clips.lance
+storage_profile: default
+modalities:
+  - text
+  - image

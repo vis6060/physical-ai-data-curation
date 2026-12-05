@@ -1,0 +1,182 @@
+{
+  "milestone": "C1",
+  "status": "COMPLETE / PASS",
+  "validator": "standard-library-only-persisted-evidence",
+  "evidence_sources": [
+    "evidence/C1_WINDOWS_WSL_EVIDENCE.txt",
+    "evidence/C1_PC_EVIDENCE.txt"
+  ],
+  "tests": [
+    {
+      "id": "C1-T30",
+      "status": "PASS",
+      "details": "Required C1 evidence and closeout files exist. JSON evidence parses with the standard library."
+    },
+    {
+      "id": "C1-T01",
+      "status": "PASS",
+      "details": "C0 PASS and final HEAD are confirmed."
+    },
+    {
+      "id": "C1-T02",
+      "status": "PASS",
+      "details": "Parent HEAD is 21a832f4ccc856789beb201cc9bb688a4a9fcc11; expected C0 final HEAD."
+    },
+    {
+      "id": "C1-T27",
+      "status": "PASS",
+      "details": "Current parent HEAD and branch match the PC baseline/final state."
+    },
+    {
+      "id": "C1-T28",
+      "status": "PASS",
+      "details": "PC evidence records unchanged HEAD and explicitly preserves pre-existing user changes outside the extension."
+    },
+    {
+      "id": "C1-T29",
+      "status": "PASS",
+      "details": "PC evidence records no Git commit or push."
+    },
+    {
+      "id": "C1-T03",
+      "status": "PASS",
+      "details": "Usable Ubuntu 24.04.5 under WSL2 is recorded in PC/WSL evidence."
+    },
+    {
+      "id": "C1-T04",
+      "status": "PASS",
+      "details": "CPU, memory, swap and disk inventory are persisted."
+    },
+    {
+      "id": "C1-T05",
+      "status": "PASS",
+      "details": "NVIDIA GPU, memory, driver and CUDA visibility are recorded."
+    },
+    {
+      "id": "C1-T06",
+      "status": "PASS",
+      "details": "Docker and Buildx inspection is recorded without starting a container."
+    },
+    {
+      "id": "C1-T07",
+      "status": "PASS",
+      "details": "NVIDIA Container Toolkit 1.20.2 inspection is recorded."
+    },
+    {
+      "id": "C1-T08",
+      "status": "PASS",
+      "details": "Pixi 0.85.0 availability is recorded."
+    },
+    {
+      "id": "C1-T09",
+      "status": "PASS",
+      "details": "Cosmos Curator v2.9.0 checkout and tag are recorded."
+    },
+    {
+      "id": "C1-T10",
+      "status": "PASS",
+      "details": "Upstream commit, submodule and three manifest hashes are persisted."
+    },
+    {
+      "id": "C1-T11",
+      "status": "PASS",
+      "details": "Frozen Pixi dev environment installation is recorded."
+    },
+    {
+      "id": "C1-T12",
+      "status": "PASS",
+      "details": "Python 3.13.14 and its dev-environment executable are recorded."
+    },
+    {
+      "id": "C1-T13",
+      "status": "PASS",
+      "details": "cosmos_curator import succeeded."
+    },
+    {
+      "id": "C1-T14",
+      "status": "PASS",
+      "details": "cosmos_curator.next import succeeded."
+    },
+    {
+      "id": "C1-T15",
+      "status": "PASS",
+      "details": "Ray 2.59.0 import/version validation succeeded without starting Ray."
+    },
+    {
+      "id": "C1-T16",
+      "status": "PASS",
+      "details": "PyArrow 25.0.0 import/version validation succeeded."
+    },
+    {
+      "id": "C1-T17",
+      "status": "PASS",
+      "details": "pylance 13.0.0 and Lance import succeeded."
+    },
+    {
+      "id": "C1-T18",
+      "status": "PASS",
+      "details": "Cosmos Curator CLI help output is recorded."
+    },
+    {
+      "id": "C1-T19",
+      "status": "PASS",
+      "details": "No DROID-100 dataset was downloaded."
+    },
+    {
+      "id": "C1-T20",
+      "status": "PASS",
+      "details": "No model weights were downloaded."
+    },
+    {
+      "id": "C1-T21",
+      "status": "PASS",
+      "details": "No Docker image was pulled or built."
+    },
+    {
+      "id": "C1-T22",
+      "status": "PASS",
+      "details": "No Docker container was started."
+    },
+    {
+      "id": "C1-T23",
+      "status": "PASS",
+      "details": "Ray was not started."
+    },
+    {
+      "id": "C1-T24",
+      "status": "PASS",
+      "details": "No GPU computation was executed."
+    },
+    {
+      "id": "C1-T25",
+      "status": "PASS",
+      "details": "No DROID adapter was implemented."
+    },
+    {
+      "id": "C1-T26",
+      "status": "PASS",
+      "details": "C2-C13 remain unexecuted."
+    }
+  ],
+  "summary": {
+    "passed": 30,
+    "failed": 0,
+    "unverified": 0
+  },
+  "failure_ids": [],
+  "unverified_ids": [],
+  "runtime_actions": {
+    "performed_by": "user_direct_pc_execution",
+    "codex_runtime_execution": false,
+    "droid_downloaded": false,
+    "other_dataset_downloaded": false,
+    "model_weights_downloaded": false,
+    "docker_images_pulled": false,
+    "docker_images_built": false,
+    "docker_containers_started": false,
+    "ray_started": false,
+    "gpu_workload_executed": false,
+    "lance_dataset_written": false
+  },
+  "next_milestone": "C2 - Official DROID-100 Acquisition and Inspection"
+}

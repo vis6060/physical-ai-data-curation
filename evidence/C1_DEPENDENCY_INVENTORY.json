@@ -1,0 +1,39 @@
+{
+  "milestone": "C1",
+  "evidence_source": "evidence/C1_PC_EVIDENCE.txt",
+  "cosmos_curator": {
+    "release": "2.9.0",
+    "commit": "84f54d844bfc6fdf839848f6644f3fc893f52209",
+    "repository": "https://github.com/NVIDIA/cosmos-curator.git",
+    "python": "3.13.14",
+    "python_executable": "/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/.pixi/envs/dev/bin/python"
+  },
+  "environment": {
+    "manager": "pixi",
+    "manager_version": "0.85.0",
+    "manager_path": "/home/vis60/.pixi/bin/pixi",
+    "environment_name": "dev",
+    "frozen": true,
+    "frozen_install_status": "PASS",
+    "environment_path": "/home/vis60/physical-ai-data-curation-runtime/c1/cosmos-curator/.pixi/envs/dev"
+  },
+  "dependencies": {
+    "python": "3.13.14",
+    "ray": "2.59.0",
+    "pyarrow": "25.0.0",
+    "lance_distribution": "pylance 13.0.0",
+    "lance_module": "lance",
+    "torch": "PRESENT_IN_LOCKED_ENVIRONMENT_UNQUERIED",
+    "cuda_packages": "PRESENT_IN_LOCKED_ENVIRONMENT_UNQUERIED"
+  },
+  "validation": {
+    "cosmos_curator_import": "PASS",
+    "cosmos_curator_next_import": "PASS",
+    "ray_import_without_start": "PASS",
+    "pyarrow_import": "PASS",
+    "lance_import": "PASS",
+    "cli_help": "PASS",
+    "ray_runtime_started": false,
+    "gpu_computation_executed": false
+  }
+}
